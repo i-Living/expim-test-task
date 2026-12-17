@@ -28,7 +28,7 @@ Working rules for this repository. The authoritative specification is [`docs/PLA
 
 ## Commands
 
-Status: phases 1–5 closed — all commands below work (`dev` starts API + Vite, `build` produces `web/dist`, `start` serves it on `:3000`); phase 6 (clean run) closes in `docs/PLAN.md` §12.
+Status: phases 1–6 closed — every command below works (`dev` starts API + Vite, `build` produces `web/dist`, `start` serves it on `:3000`); clean-run facts are in `docs/PLAN.md` §12.
 
 ```
 bun install

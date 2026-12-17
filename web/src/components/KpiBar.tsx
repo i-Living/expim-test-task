@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { type Period, useSummary } from '@/api'
 import { ErrorAlert } from '@/components/Feedback'
 import { type KpiMetric, KpiSheet } from '@/components/KpiSheet'
-import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '@/components/ui/sheet'
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { Skeleton } from '@/components/ui/skeleton'
 import { type Dictionary, formatMargin, formatRub, type Lang } from '@/i18n'
 import { cn } from '@/lib/utils'
@@ -51,7 +51,7 @@ export function KpiBar({ period, lang, t }: { period: Period; lang: Lang; t: Dic
     document.getElementById('stock')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
-  const sheetTitle =
+  const dialogTitle =
     metric === 'revenue'
       ? t.sheetRevenue
       : metric === 'cogs'
@@ -92,20 +92,22 @@ export function KpiBar({ period, lang, t }: { period: Period; lang: Lang; t: Dic
         </button>
       </div>
 
-      <Sheet
+      <Dialog
         open={metric !== null}
         onOpenChange={(open) => {
           if (!open) setMetric(null)
         }}
       >
-        <SheetContent className="w-full overflow-y-auto sm:max-w-4xl">
-          <SheetHeader className="border-b border-line pb-3">
-            <SheetTitle className="font-display text-xl">{sheetTitle}</SheetTitle>
-            <SheetDescription>{t.sheetSubtitle}</SheetDescription>
-          </SheetHeader>
-          {metric ? <KpiSheet metric={metric} period={period} lang={lang} t={t} /> : null}
-        </SheetContent>
-      </Sheet>
+        <DialogContent className="flex max-h-[85vh] w-full flex-col gap-0 p-0 sm:max-w-7xl">
+          <DialogHeader className="border-b border-line px-5 py-4 pr-12">
+            <DialogTitle className="font-display text-xl">{dialogTitle}</DialogTitle>
+            <DialogDescription>{t.sheetSubtitle}</DialogDescription>
+          </DialogHeader>
+          <div className="min-h-0 flex-1 overflow-y-auto">
+            {metric ? <KpiSheet key={metric} metric={metric} period={period} lang={lang} t={t} /> : null}
+          </div>
+        </DialogContent>
+      </Dialog>
     </>
   )
 }

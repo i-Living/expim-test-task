@@ -1,11 +1,15 @@
 import { Fragment, useState } from 'react'
 import { type Period, useReceipts, useReturns, useSales } from '@/api'
 import { ErrorAlert, TableSkeleton } from '@/components/Feedback'
+import { PaginationBar } from '@/components/PaginationBar'
 import { SaleDetail } from '@/components/SaleDetail'
+import { SortHead } from '@/components/SortHead'
 import { Alert, AlertTitle } from '@/components/ui/alert'
 import { Badge } from '@/components/ui/badge'
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
+import { Table, TableBody, TableCell, TableHeader, TableRow } from '@/components/ui/table'
 import { type Dictionary, formatDate, formatNumber, formatRub, interpolate, type Lang } from '@/i18n'
+import { usePagination } from '@/lib/pagination'
+import { type SortValue, sortRows, useSort } from '@/lib/sort'
 
 type FeedItem =
   | {
@@ -39,33 +43,23 @@ type FeedItem =
       restock: 0 | 1
     }
 
+type FeedKey = 'kind' | 'date' | 'doc' | 'product' | 'qty' | 'amount'
+
 const kindOrder: Record<FeedItem['kind'], number> = { receipt: 0, sale: 1, return: 2 }
+
+const feedValue = (item: FeedItem, key: FeedKey): SortValue => (key === 'kind' ? kindOrder[item.kind] : item[key])
 
 export function OperationsFeed({ period, lang, t }: { period: Period; lang: Lang; t: Dictionary }) {
   const sales = useSales(period)
   const receipts = useReceipts()
   const returns = useReturns()
   const [expandedId, setExpandedId] = useState<number | null>(null)
-
-  if (sales.isPending || receipts.isPending || returns.isPending) return <TableSkeleton rows={5} />
-  if (sales.isError || receipts.isError || returns.isError) {
-    return (
-      <ErrorAlert
-        message={sales.error?.message ?? receipts.error?.message ?? returns.error?.message}
-        onRetry={() => {
-          void sales.refetch()
-          void receipts.refetch()
-          void returns.refetch()
-        }}
-        t={t}
-      />
-    )
-  }
+  const { sort, toggleSort } = useSort<FeedKey>({ key: 'date', dir: 'desc' })
 
   const inPeriod = (date: string): boolean => date >= period.from && date <= period.to
 
   const items: FeedItem[] = [
-    ...receipts.data
+    ...(receipts.data ?? [])
       .filter((receipt) => inPeriod(receipt.received_at))
       .flatMap((receipt) =>
         receipt.items.map(
@@ -80,7 +74,7 @@ export function OperationsFeed({ period, lang, t }: { period: Period; lang: Lang
           }),
         ),
       ),
-    ...sales.data.map(
+    ...(sales.data ?? []).map(
       (row): FeedItem => ({
         kind: 'sale',
         key: `sale-${row.sale_item_id}`,
@@ -93,7 +87,7 @@ export function OperationsFeed({ period, lang, t }: { period: Period; lang: Lang
         shortfallQty: row.shortfall_qty,
       }),
     ),
-    ...returns.data
+    ...(returns.data ?? [])
       .filter(
         (row) => inPeriod(row.returned_at) && (period.marketplace === '' || row.marketplace === period.marketplace),
       )
@@ -111,12 +105,31 @@ export function OperationsFeed({ period, lang, t }: { period: Period; lang: Lang
       ),
   ]
 
-  items.sort((a, b) => {
-    if (a.date !== b.date) return a.date < b.date ? 1 : -1
-    return kindOrder[a.kind] - kindOrder[b.kind]
+  const rows = sortRows(items, sort, feedValue, lang)
+  const { pageRows, page, pageCount, start, end, total, setPage } = usePagination(rows, {
+    resetKey: `${period.from}|${period.to}|${period.marketplace}`,
   })
 
-  const shortfallTotal = sales.data.reduce((total, row) => total + row.shortfall_qty, 0)
+  if (sales.isPending || receipts.isPending || returns.isPending) return <TableSkeleton rows={5} />
+  if (sales.isError || receipts.isError || returns.isError) {
+    return (
+      <ErrorAlert
+        message={sales.error?.message ?? receipts.error?.message ?? returns.error?.message}
+        onRetry={() => {
+          void sales.refetch()
+          void receipts.refetch()
+          void returns.refetch()
+        }}
+        t={t}
+      />
+    )
+  }
+
+  const shortfallTotal = sales.data.reduce((acc, row) => acc + row.shortfall_qty, 0)
+  const onSort = (key: FeedKey) => {
+    toggleSort(key)
+    setPage(1)
+  }
 
   return (
     <div className="grid gap-3">
@@ -128,20 +141,20 @@ export function OperationsFeed({ period, lang, t }: { period: Period; lang: Lang
       {items.length === 0 ? (
         <p className="py-4 text-sm text-muted-foreground">{t.noOperations}</p>
       ) : (
-        <div className="overflow-x-auto rounded-lg border border-line bg-card">
+        <div className="rounded-lg border border-line bg-card">
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead>{t.colType}</TableHead>
-                <TableHead>{t.colDate}</TableHead>
-                <TableHead>{t.colDocument}</TableHead>
-                <TableHead>{t.colProduct}</TableHead>
-                <TableHead className="text-right">{t.colQty}</TableHead>
-                <TableHead className="text-right">{t.colAmount}</TableHead>
+                <SortHead label={t.colType} sortKey="kind" sort={sort} onSort={onSort} />
+                <SortHead label={t.colDate} sortKey="date" sort={sort} onSort={onSort} />
+                <SortHead label={t.colDocument} sortKey="doc" sort={sort} onSort={onSort} />
+                <SortHead label={t.colProduct} sortKey="product" sort={sort} onSort={onSort} />
+                <SortHead label={t.colQty} sortKey="qty" sort={sort} onSort={onSort} align="right" />
+                <SortHead label={t.colAmount} sortKey="amount" sort={sort} onSort={onSort} align="right" />
               </TableRow>
             </TableHeader>
             <TableBody>
-              {items.map((item) => {
+              {pageRows.map((item) => {
                 const typeBadge =
                   item.kind === 'receipt' ? (
                     <Badge variant="outline">{t.typeReceipt}</Badge>
@@ -196,6 +209,16 @@ export function OperationsFeed({ period, lang, t }: { period: Period; lang: Lang
               })}
             </TableBody>
           </Table>
+          <PaginationBar
+            page={page}
+            pageCount={pageCount}
+            start={start}
+            end={end}
+            total={total}
+            onPageChange={setPage}
+            lang={lang}
+            t={t}
+          />
         </div>
       )}
     </div>

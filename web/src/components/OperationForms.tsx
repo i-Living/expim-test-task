@@ -10,6 +10,7 @@ import {
   useSales,
 } from '@/api'
 import { ErrorAlert, TableSkeleton } from '@/components/Feedback'
+import { FilterSelect } from '@/components/FilterSelect'
 import { Alert, AlertTitle } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
 import { Checkbox } from '@/components/ui/checkbox'
@@ -35,7 +36,7 @@ const parseNonNegativeInt = (value: string): number | null => {
 
 function Field({ id, label, children }: { id: string; label: string; children: ReactNode }) {
   return (
-    <div className="grid gap-1.5">
+    <div className="grid min-w-0 gap-1.5">
       <Label htmlFor={id} className="text-[11px] uppercase tracking-wider text-muted-foreground">
         {label}
       </Label>
@@ -94,22 +95,13 @@ function ReceiptForm({ period, products, t }: { period: Period; products: Produc
         {products.length === 0 ? (
           <p className="text-xs text-muted-foreground">{t.noProducts}</p>
         ) : (
-          <Select
-            items={productItems}
+          <FilterSelect
+            id="receipt-product"
+            options={productItems}
             value={effectiveProductId}
-            onValueChange={(value) => setProductId(typeof value === 'string' ? value : effectiveProductId)}
-          >
-            <SelectTrigger id="receipt-product" className="w-full">
-              <SelectValue />
-            </SelectTrigger>
-            <SelectContent>
-              {productItems.map((item) => (
-                <SelectItem key={item.value} value={item.value}>
-                  {item.label}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
+            onValueChange={setProductId}
+            t={t}
+          />
         )}
       </Field>
       <div className="grid grid-cols-2 gap-3">
@@ -230,22 +222,13 @@ function SaleForm({ period, products, t }: { period: Period; products: ProductRo
         {products.length === 0 ? (
           <p className="text-xs text-muted-foreground">{t.noProducts}</p>
         ) : (
-          <Select
-            items={productItems}
+          <FilterSelect
+            id="sale-product"
+            options={productItems}
             value={effectiveProductId}
-            onValueChange={(value) => setProductId(typeof value === 'string' ? value : effectiveProductId)}
-          >
-            <SelectTrigger id="sale-product" className="w-full">
-              <SelectValue />
-            </SelectTrigger>
-            <SelectContent>
-              {productItems.map((item) => (
-                <SelectItem key={item.value} value={item.value}>
-                  {item.label}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
+            onValueChange={setProductId}
+            t={t}
+          />
         )}
       </Field>
       <div className="grid grid-cols-2 gap-3">
@@ -358,27 +341,17 @@ function ReturnForm({ period, lines, lang, t }: { period: Period; lines: SaleRow
         {lines.length === 0 ? (
           <p className="text-xs text-muted-foreground">{t.noSaleLines}</p>
         ) : (
-          <Select
-            items={lineItems}
+          <FilterSelect
+            id="return-line"
+            options={lineItems}
             value={effectiveLine ? String(effectiveLine.sale_item_id) : ''}
             onValueChange={(value) => {
-              if (typeof value === 'string') {
-                setSaleItemId(value)
-                setRefund(null)
-              }
+              setSaleItemId(value)
+              setRefund(null)
             }}
-          >
-            <SelectTrigger id="return-line" className="w-full">
-              <SelectValue />
-            </SelectTrigger>
-            <SelectContent className="min-w-[22rem]">
-              {lineItems.map((item) => (
-                <SelectItem key={item.value} value={item.value}>
-                  {item.label}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
+            t={t}
+            contentClassName="min-w-[22rem]"
+          />
         )}
       </Field>
       <div className="grid grid-cols-2 gap-3">

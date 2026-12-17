@@ -1,0 +1,35 @@
+{
+  "name": "expim",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "bun src/seed.ts",
+    "dev": "bun scripts/dev.ts",
+    "dev:api": "bun --watch src/api/server.ts",
+    "dev:web": "vite",
+    "build": "vite build",
+    "start": "bun src/api/server.ts",
+    "test": "bun test",
+    "check": "tsc --noEmit && biome check . && bun test --coverage"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.9.1",
+    "@tanstack/react-query": "^5.108.7",
+    "hono": "^5.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/bun": "^1.4.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

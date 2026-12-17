@@ -1,0 +1,6 @@
+{
+  "cards": [
+    { "nmID": 200001, "vendorCode": "WB-A-01", "product_sku": "SKU-A", "title": "Товар А" },
+    { "nmID": 200002, "vendorCode": "WB-B-01", "product_sku": "SKU-B", "title": "Товар Б" }
+  ]
+}

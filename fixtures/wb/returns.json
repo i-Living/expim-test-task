@@ -1,0 +1,14 @@
+{
+  "report": [
+    {
+      "return_number": "WB-RET-0001",
+      "returned_at": "2026-12-08",
+      "srid": "WB-2026-0001",
+      "vendorCode": "WB-A-01",
+      "quantity": 1,
+      "refund_rub": 1500,
+      "fee_refund_rub": 150,
+      "restock": 1
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "report": [
+    {
+      "srid": "WB-2026-0001",
+      "date": "2026-12-06",
+      "items": [{ "nmId": 200001, "vendorCode": "WB-A-01", "title": "Товар А", "quantity": 1, "price_rub": 1500 }]
+    }
+  ]
+}

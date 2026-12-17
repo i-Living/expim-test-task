@@ -3,7 +3,3902 @@
     {
       "srid": "WB-2026-0001",
       "date": "2026-12-06",
-      "items": [{ "nmId": 200001, "vendorCode": "WB-A-01", "title": "Товар А", "quantity": 1, "price_rub": 1500 }]
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 1,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0002",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 1,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0003",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 2,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0004",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0005",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0006",
+      "date": "2026-12-15",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 2,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0007",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 2,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0008",
+      "date": "2026-12-23",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 1,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0009",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0010",
+      "date": "2026-12-23",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0011",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 2,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0012",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 3,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0013",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 2,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0014",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 2,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0015",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0016",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 2,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0017",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 1,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0018",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 2,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0019",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 1,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0020",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 3,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0021",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 2,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0022",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 1,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0023",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 1,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0024",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0025",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 2,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0026",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0027",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0028",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 2,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0029",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 1,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0030",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 2,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0031",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 3,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0032",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 3,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0033",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0034",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 2,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0035",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0036",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 1,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0037",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 2,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0038",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 2,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0039",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 2,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0040",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 2,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0041",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 2,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0042",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0043",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 1,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0044",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 3,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0045",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 1,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0046",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 2,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0047",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 3,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0048",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 2,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0049",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 2,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0050",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0051",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 2,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0052",
+      "date": "2026-12-10",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 1,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0053",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 2,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0054",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 2,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0055",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0056",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0057",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 2,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0058",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 2,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0059",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 2,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0060",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 3,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0061",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 1,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0062",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 2,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0063",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 4,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0064",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0065",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 2,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0066",
+      "date": "2026-12-11",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 1,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0067",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 1,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0068",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0069",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 2,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0070",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0071",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 2,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0072",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 3,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0073",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 3,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0074",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 2,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0075",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 3,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0076",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 2,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0077",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 3,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0078",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 2,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0079",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 1,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0080",
+      "date": "2026-12-12",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 2,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0081",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 1,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0082",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 2,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0083",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 5,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0084",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 2,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0085",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 3,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0086",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 3,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0087",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 1,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0088",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0089",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0090",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 1,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0091",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 1,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0092",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 1,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0093",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 2,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0094",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 3,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0095",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 1,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0096",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 2,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0097",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 3,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0098",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 2,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0099",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 1,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0100",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 1,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0101",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 1,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0102",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 2,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0103",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 2,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0104",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 2,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0105",
+      "date": "2026-12-15",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0106",
+      "date": "2026-12-15",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 2,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0107",
+      "date": "2026-12-15",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 2,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0108",
+      "date": "2026-12-15",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 1,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0109",
+      "date": "2026-12-15",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 3,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0110",
+      "date": "2026-12-15",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 1,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0111",
+      "date": "2026-12-15",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 3,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0112",
+      "date": "2026-12-15",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 2,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0113",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 3,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0114",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0115",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 3,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0116",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 1,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0117",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 1,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0118",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 1,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0119",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 2,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0120",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 2,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0121",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0122",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 1,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0123",
+      "date": "2026-12-16",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 1,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0124",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 3,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0125",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 2,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0126",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 1,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0127",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 3,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0128",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 3,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0129",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 2,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0130",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0131",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 1,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0132",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 2,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0133",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 1,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0134",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 2,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0135",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0136",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 2,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0137",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 2,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0138",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 1,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0139",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 3,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0140",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 3,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0141",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0142",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 1,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0143",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 3,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0144",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 2,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0145",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 3,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0146",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 1,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0147",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 3,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0148",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 3,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0149",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 3,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0150",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 2,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0151",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 2,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0152",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 2,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0153",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 2,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0154",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0155",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 4,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0156",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 1,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0157",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 3,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0158",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 3,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0159",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 1,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0160",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 2,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0161",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0162",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 2,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0163",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0164",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0165",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 2,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0166",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 1,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0167",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 1,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0168",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 1,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0169",
+      "date": "2026-12-20",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 3,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0170",
+      "date": "2026-12-20",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 3,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0171",
+      "date": "2026-12-20",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 3,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0172",
+      "date": "2026-12-20",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 2,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0173",
+      "date": "2026-12-20",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 3,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0174",
+      "date": "2026-12-20",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 2,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0175",
+      "date": "2026-12-20",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 1,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0176",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 2,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0177",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 3,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0178",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 1,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0179",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0180",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 4,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0181",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0182",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0183",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 1,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0184",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 2,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0185",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 1,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0186",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 3,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0187",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 3,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0188",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 2,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0189",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 2,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0190",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 1,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0191",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 2,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0192",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 2,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0193",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 2,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0194",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 2,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0195",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0196",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 3,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0197",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 2,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0198",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 1,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0199",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 3,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0200",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 5,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0201",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 1,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0202",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 1,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0203",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 1,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0204",
+      "date": "2026-12-23",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 2,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0205",
+      "date": "2026-12-23",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 2,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0206",
+      "date": "2026-12-23",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0207",
+      "date": "2026-12-23",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 1,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0208",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 2,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0209",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 1,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0210",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 2,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0211",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0212",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 2,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0213",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 2,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0214",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 3,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0215",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 1,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0216",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 1,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0217",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 1,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0218",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 2,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0219",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 3,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0220",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0221",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 2,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0222",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 1,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0223",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 2,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0224",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 1,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0225",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 2,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0226",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 2,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0227",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 5,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0228",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0229",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0230",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 1,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0231",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 2,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0232",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 3,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0233",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 1,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0234",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 4,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0235",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 1,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0236",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200019,
+          "vendorCode": "WB-S-01",
+          "title": "Свитер вязаный",
+          "quantity": 2,
+          "price_rub": 2890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0237",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 1,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0238",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 2,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0239",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 2,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0240",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 3,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0241",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 3,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0242",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0243",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 2,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0244",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 3,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0245",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 2,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0246",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 3,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0247",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 4,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0248",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 4,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0249",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 1,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0250",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 1,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0251",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 2,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0252",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 3,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0253",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 3,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0254",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 1,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0255",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 1,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0256",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 3,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0257",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 3,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0258",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 3,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0259",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 1,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0260",
+      "date": "2026-12-27",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 1,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0261",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 3,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0262",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200002,
+          "vendorCode": "WB-B-01",
+          "title": "Набор носков, 3 пары",
+          "quantity": 2,
+          "price_rub": 1200
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0263",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 1,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0264",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 2,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0265",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 3,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0266",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 2,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0267",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 2,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0268",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 1,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0269",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 3,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0270",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 2,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0271",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 2,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0272",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0273",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200018,
+          "vendorCode": "WB-R-01",
+          "title": "Термос дорожный 1 л",
+          "quantity": 1,
+          "price_rub": 2490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0274",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "nmId": 200020,
+          "vendorCode": "WB-T-01",
+          "title": "Дождевик компактный",
+          "quantity": 2,
+          "price_rub": 1690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0275",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 1,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0276",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0277",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 5,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0278",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "nmId": 200008,
+          "vendorCode": "WB-H-01",
+          "title": "Шарф вязаный",
+          "quantity": 1,
+          "price_rub": 1090
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0279",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "nmId": 200010,
+          "vendorCode": "WB-J-01",
+          "title": "Бутылка для воды 700 мл",
+          "quantity": 2,
+          "price_rub": 790
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0280",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 2,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0281",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 1,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0282",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "nmId": 200014,
+          "vendorCode": "WB-N-01",
+          "title": "Полотенце махровое",
+          "quantity": 1,
+          "price_rub": 1190
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0283",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 2,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0284",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 3,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0285",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200001,
+          "vendorCode": "WB-A-01",
+          "title": "Футболка хлопковая",
+          "quantity": 2,
+          "price_rub": 1500
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0286",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200003,
+          "vendorCode": "WB-C-01",
+          "title": "Рюкзак городской 20 л",
+          "quantity": 1,
+          "price_rub": 1990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0287",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200004,
+          "vendorCode": "WB-D-01",
+          "title": "Плед флисовый 130×160",
+          "quantity": 1,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0288",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200005,
+          "vendorCode": "WB-E-01",
+          "title": "Термокружка 450 мл",
+          "quantity": 3,
+          "price_rub": 590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0289",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 1,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0290",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200006,
+          "vendorCode": "WB-F-01",
+          "title": "Куртка зимняя",
+          "quantity": 2,
+          "price_rub": 3990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0291",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200007,
+          "vendorCode": "WB-G-01",
+          "title": "Кепка бейсболка",
+          "quantity": 2,
+          "price_rub": 890
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0292",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200009,
+          "vendorCode": "WB-I-01",
+          "title": "Перчатки зимние",
+          "quantity": 2,
+          "price_rub": 1390
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0293",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200011,
+          "vendorCode": "WB-K-01",
+          "title": "Косметичка дорожная",
+          "quantity": 3,
+          "price_rub": 1290
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0294",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200012,
+          "vendorCode": "WB-L-01",
+          "title": "Сумка-шоппер хлопковая",
+          "quantity": 3,
+          "price_rub": 990
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0295",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200013,
+          "vendorCode": "WB-M-01",
+          "title": "Органайзер для белья",
+          "quantity": 3,
+          "price_rub": 1590
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0296",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 2,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0297",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200015,
+          "vendorCode": "WB-O-01",
+          "title": "Подушка декоративная",
+          "quantity": 3,
+          "price_rub": 1490
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0298",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 3,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0299",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200016,
+          "vendorCode": "WB-P-01",
+          "title": "Свеча ароматическая",
+          "quantity": 5,
+          "price_rub": 690
+        }
+      ]
+    },
+    {
+      "srid": "WB-2026-0300",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "nmId": 200017,
+          "vendorCode": "WB-Q-01",
+          "title": "Кружка керамическая",
+          "quantity": 1,
+          "price_rub": 890
+        }
+      ]
     }
   ]
 }

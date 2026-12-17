@@ -10,6 +10,106 @@
         "refund_rub": 1200,
         "fee_refund_rub": 120,
         "restock": 0
+      },
+      {
+        "return_number": "OZ-RET-0002",
+        "returned_at": "2026-12-21",
+        "posting_number": "OZ-2026-0007",
+        "offer_id": "OZ-D-01",
+        "quantity": 1,
+        "refund_rub": 1490,
+        "fee_refund_rub": 298,
+        "restock": 0
+      },
+      {
+        "return_number": "OZ-RET-0003",
+        "returned_at": "2026-12-20",
+        "posting_number": "OZ-2026-0010",
+        "offer_id": "OZ-E-01",
+        "quantity": 1,
+        "refund_rub": 590,
+        "fee_refund_rub": 118,
+        "restock": 1
+      },
+      {
+        "return_number": "OZ-RET-0004",
+        "returned_at": "2026-12-22",
+        "posting_number": "OZ-2026-0013",
+        "offer_id": "OZ-F-01",
+        "quantity": 1,
+        "refund_rub": 3990,
+        "fee_refund_rub": 798,
+        "restock": 1
+      },
+      {
+        "return_number": "OZ-RET-0005",
+        "returned_at": "2026-12-15",
+        "posting_number": "OZ-2026-0071",
+        "offer_id": "OZ-G-01",
+        "quantity": 1,
+        "refund_rub": 890,
+        "fee_refund_rub": 178,
+        "restock": 1
+      },
+      {
+        "return_number": "OZ-RET-0006",
+        "returned_at": "2026-12-21",
+        "posting_number": "OZ-2026-0128",
+        "offer_id": "OZ-I-01",
+        "quantity": 1,
+        "refund_rub": 1390,
+        "fee_refund_rub": 278,
+        "restock": 1
+      },
+      {
+        "return_number": "OZ-RET-0007",
+        "returned_at": "2026-12-26",
+        "posting_number": "OZ-2026-0221",
+        "offer_id": "OZ-K-01",
+        "quantity": 1,
+        "refund_rub": 1290,
+        "fee_refund_rub": 258,
+        "restock": 0
+      },
+      {
+        "return_number": "OZ-RET-0008",
+        "returned_at": "2026-12-15",
+        "posting_number": "OZ-2026-0053",
+        "offer_id": "OZ-M-01",
+        "quantity": 1,
+        "refund_rub": 1590,
+        "fee_refund_rub": 318,
+        "restock": 1
+      },
+      {
+        "return_number": "OZ-RET-0009",
+        "returned_at": "2026-12-25",
+        "posting_number": "OZ-2026-0211",
+        "offer_id": "OZ-O-01",
+        "quantity": 1,
+        "refund_rub": 1490,
+        "fee_refund_rub": 298,
+        "restock": 1
+      },
+      {
+        "return_number": "OZ-RET-0010",
+        "returned_at": "2026-12-12",
+        "posting_number": "OZ-2026-0024",
+        "offer_id": "OZ-Q-01",
+        "quantity": 1,
+        "refund_rub": 890,
+        "fee_refund_rub": 178,
+        "restock": 0
+      },
+      {
+        "return_number": "OZ-RET-0011",
+        "returned_at": "2026-12-22",
+        "posting_number": "OZ-2026-0173",
+        "offer_id": "OZ-S-01",
+        "quantity": 1,
+        "refund_rub": 2890,
+        "fee_refund_rub": 578,
+        "restock": 1
       }
     ]
   }

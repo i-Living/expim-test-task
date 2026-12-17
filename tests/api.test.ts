@@ -20,17 +20,17 @@ describe('api', () => {
       margin: number | null
       stock_value_rub: number
     }
-    expect(summary.revenue_rub).toBe(4200)
-    expect(summary.cogs_rub).toBe(3000)
-    expect(summary.expenses_rub).toBe(1020)
-    expect(summary.profit_rub).toBe(180)
-    expect(toBasisPoints(summary.margin)).toBe(429)
-    expect(summary.stock_value_rub).toBe(3800)
+    expect(summary.revenue_rub).toBe(1615500)
+    expect(summary.cogs_rub).toBe(942400)
+    expect(summary.expenses_rub).toBe(476336)
+    expect(summary.profit_rub).toBe(196764)
+    expect(toBasisPoints(summary.margin)).toBe(1218)
+    expect(summary.stock_value_rub).toBe(159850)
 
     const reimportRes = await app.request('/api/import/fixtures', { method: 'POST' })
     expect(reimportRes.status).toBe(200)
     const reimport = (await reimportRes.json()) as { inserted: number; updated: number; unchanged: number }
-    expect(reimport).toEqual({ inserted: 0, updated: 0, unchanged: 21 })
+    expect(reimport).toEqual({ inserted: 0, updated: 0, unchanged: 2531 })
     const summaryAfterReimport = (await (await app.request(`/api/summary?${query}`)).json()) as unknown
     expect(summaryAfterReimport).toEqual(summary)
 
@@ -46,7 +46,7 @@ describe('api', () => {
     const unknownMarketplaceRes = await app.request(`/api/summary?${query}&marketplace=yandex`)
     expect(unknownMarketplaceRes.status).toBe(400)
 
-    db.query("INSERT INTO products (sku, name) VALUES ('SKU-C', 'Товар В')").run()
+    db.query("INSERT INTO products (sku, name) VALUES ('SKU-Z', 'Товар без продаж')").run()
 
     const productsRes = await app.request(`/api/products?${query}`)
     expect(productsRes.status).toBe(200)
@@ -57,11 +57,11 @@ describe('api', () => {
       stock_qty: number
       stock_value_rub: number
     }[]
-    const товарВ = products.find((row) => row.name === 'Товар В')
-    expect(товарВ).toBeDefined()
-    expect(товарВ?.revenue_rub).toBe(0)
-    expect(товарВ?.margin).toBeNull()
-    expect(товарВ?.stock_qty).toBe(0)
+    const товарБезПродаж = products.find((row) => row.name === 'Товар без продаж')
+    expect(товарБезПродаж).toBeDefined()
+    expect(товарБезПродаж?.revenue_rub).toBe(0)
+    expect(товарБезПродаж?.margin).toBeNull()
+    expect(товарБезПродаж?.stock_qty).toBe(0)
 
     const marketplacesRes = await app.request(`/api/marketplaces?${query}`)
     expect(marketplacesRes.status).toBe(200)
@@ -69,24 +69,24 @@ describe('api', () => {
       marketplaces: { code: string; revenue_rub: number; expense_breakdown: Record<string, number> }[]
     }
     expect(marketplaces.marketplaces.map((row) => row.code)).toEqual(['ozon', 'wb'])
-    expect(marketplaces.marketplaces.reduce((total, row) => total + row.revenue_rub, 0)).toBe(4200)
+    expect(marketplaces.marketplaces.reduce((total, row) => total + row.revenue_rub, 0)).toBe(1615500)
     const ozon = marketplaces.marketplaces.find((row) => row.code === 'ozon')
-    expect(ozon?.expense_breakdown.commission).toBe(420)
+    expect(ozon?.expense_breakdown.commission).toBe(164198)
 
     const stockRes = await app.request('/api/stock')
     expect(stockRes.status).toBe(200)
     const stock = (await stockRes.json()) as { receipt_item_id: number; qty_left: number; value_rub: number }[]
-    expect(stock.reduce((total, row) => total + row.value_rub, 0)).toBe(3800)
+    expect(stock.reduce((total, row) => total + row.value_rub, 0)).toBe(159850)
 
     const receiptsRes = await app.request('/api/receipts')
     expect(receiptsRes.status).toBe(200)
     const receipts = (await receiptsRes.json()) as { items: unknown[] }[]
-    expect(receipts.length).toBe(3)
+    expect(receipts.length).toBe(71)
 
     const returnsRes = await app.request('/api/returns')
     expect(returnsRes.status).toBe(200)
     const returns = (await returnsRes.json()) as { restock: number; qty: number }[]
-    expect(returns.length).toBe(2)
+    expect(returns.length).toBe(20)
 
     const salesRes = await app.request(`/api/sales?${query}`)
     expect(salesRes.status).toBe(200)
@@ -99,7 +99,7 @@ describe('api', () => {
       advertising_rub: number
       fee_refund_rub: number
     }[]
-    expect(sales.length).toBe(3)
+    expect(sales.length).toBe(600)
     expect(sales[0]?.commission_rub).toBe(300)
     expect(sales[0]?.logistics_rub).toBe(100)
     expect(sales[0]?.advertising_rub).toBe(150)
@@ -157,9 +157,9 @@ describe('api', () => {
 
     const afterRes = await app.request(`/api/summary?${query}`)
     const after = (await afterRes.json()) as { revenue_rub: number; expenses_rub: number; profit_rub: number }
-    expect(after.revenue_rub).toBe(2700)
-    expect(after.expenses_rub).toBe(870)
-    expect(after.profit_rub).toBe(-1170)
+    expect(after.revenue_rub).toBe(1614000)
+    expect(after.expenses_rub).toBe(476186)
+    expect(after.profit_rub).toBe(195414)
 
     const missingProductRes = await app.request('/api/receipts', {
       method: 'POST',

@@ -1,8 +1,126 @@
 {
   "result": {
     "items": [
-      { "product_id": 100001, "offer_id": "OZ-A-01", "product_sku": "SKU-A", "name": "Товар А" },
-      { "product_id": 100002, "offer_id": "OZ-B-01", "product_sku": "SKU-B", "name": "Товар Б" }
+      {
+        "product_id": 100001,
+        "offer_id": "OZ-A-01",
+        "product_sku": "SKU-A",
+        "name": "Футболка хлопковая"
+      },
+      {
+        "product_id": 100002,
+        "offer_id": "OZ-B-01",
+        "product_sku": "SKU-B",
+        "name": "Набор носков, 3 пары"
+      },
+      {
+        "product_id": 100003,
+        "offer_id": "OZ-C-01",
+        "product_sku": "SKU-C",
+        "name": "Рюкзак городской 20 л"
+      },
+      {
+        "product_id": 100004,
+        "offer_id": "OZ-D-01",
+        "product_sku": "SKU-D",
+        "name": "Плед флисовый 130×160"
+      },
+      {
+        "product_id": 100005,
+        "offer_id": "OZ-E-01",
+        "product_sku": "SKU-E",
+        "name": "Термокружка 450 мл"
+      },
+      {
+        "product_id": 100006,
+        "offer_id": "OZ-F-01",
+        "product_sku": "SKU-F",
+        "name": "Куртка зимняя"
+      },
+      {
+        "product_id": 100007,
+        "offer_id": "OZ-G-01",
+        "product_sku": "SKU-G",
+        "name": "Кепка бейсболка"
+      },
+      {
+        "product_id": 100008,
+        "offer_id": "OZ-H-01",
+        "product_sku": "SKU-H",
+        "name": "Шарф вязаный"
+      },
+      {
+        "product_id": 100009,
+        "offer_id": "OZ-I-01",
+        "product_sku": "SKU-I",
+        "name": "Перчатки зимние"
+      },
+      {
+        "product_id": 100010,
+        "offer_id": "OZ-J-01",
+        "product_sku": "SKU-J",
+        "name": "Бутылка для воды 700 мл"
+      },
+      {
+        "product_id": 100011,
+        "offer_id": "OZ-K-01",
+        "product_sku": "SKU-K",
+        "name": "Косметичка дорожная"
+      },
+      {
+        "product_id": 100012,
+        "offer_id": "OZ-L-01",
+        "product_sku": "SKU-L",
+        "name": "Сумка-шоппер хлопковая"
+      },
+      {
+        "product_id": 100013,
+        "offer_id": "OZ-M-01",
+        "product_sku": "SKU-M",
+        "name": "Органайзер для белья"
+      },
+      {
+        "product_id": 100014,
+        "offer_id": "OZ-N-01",
+        "product_sku": "SKU-N",
+        "name": "Полотенце махровое"
+      },
+      {
+        "product_id": 100015,
+        "offer_id": "OZ-O-01",
+        "product_sku": "SKU-O",
+        "name": "Подушка декоративная"
+      },
+      {
+        "product_id": 100016,
+        "offer_id": "OZ-P-01",
+        "product_sku": "SKU-P",
+        "name": "Свеча ароматическая"
+      },
+      {
+        "product_id": 100017,
+        "offer_id": "OZ-Q-01",
+        "product_sku": "SKU-Q",
+        "name": "Кружка керамическая"
+      },
+      {
+        "product_id": 100018,
+        "offer_id": "OZ-R-01",
+        "product_sku": "SKU-R",
+        "name": "Термос дорожный 1 л"
+      },
+      {
+        "product_id": 100019,
+        "offer_id": "OZ-S-01",
+        "product_sku": "SKU-S",
+        "name": "Свитер вязаный"
+      },
+      {
+        "product_id": 100020,
+        "offer_id": "OZ-T-01",
+        "product_sku": "SKU-T",
+        "name": "Дождевик компактный"
+      }
     ]
   }
 }

@@ -5,19 +5,853 @@
       "external_doc_id": "receipt-1",
       "doc_number": "П-0001",
       "received_at": "2026-12-01",
-      "items": [{ "sku": "SKU-A", "qty": 1, "unit_cost_rub": 800 }]
+      "items": [
+        {
+          "sku": "SKU-A",
+          "qty": 1,
+          "unit_cost_rub": 800
+        }
+      ]
     },
     {
       "external_doc_id": "receipt-2",
       "doc_number": "П-0002",
       "received_at": "2026-12-03",
-      "items": [{ "sku": "SKU-A", "qty": 3, "unit_cost_rub": 1000 }]
+      "items": [
+        {
+          "sku": "SKU-A",
+          "qty": 3,
+          "unit_cost_rub": 1000
+        }
+      ]
     },
     {
       "external_doc_id": "receipt-3",
       "doc_number": "П-0003",
       "received_at": "2026-12-04",
-      "items": [{ "sku": "SKU-B", "qty": 5, "unit_cost_rub": 600 }]
+      "items": [
+        {
+          "sku": "SKU-B",
+          "qty": 5,
+          "unit_cost_rub": 600
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-4",
+      "doc_number": "П-0004",
+      "received_at": "2026-12-10",
+      "items": [
+        {
+          "sku": "SKU-C",
+          "qty": 10,
+          "unit_cost_rub": 1200
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-5",
+      "doc_number": "П-0005",
+      "received_at": "2026-12-11",
+      "items": [
+        {
+          "sku": "SKU-D",
+          "qty": 8,
+          "unit_cost_rub": 900
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-6",
+      "doc_number": "П-0006",
+      "received_at": "2026-12-12",
+      "items": [
+        {
+          "sku": "SKU-E",
+          "qty": 12,
+          "unit_cost_rub": 350
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-7",
+      "doc_number": "П-0007",
+      "received_at": "2026-12-13",
+      "items": [
+        {
+          "sku": "SKU-F",
+          "qty": 6,
+          "unit_cost_rub": 2500
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-8",
+      "doc_number": "П-0008",
+      "received_at": "2026-12-20",
+      "items": [
+        {
+          "sku": "SKU-C",
+          "qty": 6,
+          "unit_cost_rub": 1300
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-9",
+      "doc_number": "П-0009",
+      "received_at": "2026-12-22",
+      "items": [
+        {
+          "sku": "SKU-D",
+          "qty": 6,
+          "unit_cost_rub": 950
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-10",
+      "doc_number": "П-0010",
+      "received_at": "2026-12-24",
+      "items": [
+        {
+          "sku": "SKU-E",
+          "qty": 10,
+          "unit_cost_rub": 380
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-11",
+      "doc_number": "П-0011",
+      "received_at": "2026-12-25",
+      "items": [
+        {
+          "sku": "SKU-F",
+          "qty": 4,
+          "unit_cost_rub": 2600
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-12",
+      "doc_number": "П-0012",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-G",
+          "qty": 22,
+          "unit_cost_rub": 450
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-13",
+      "doc_number": "П-0013",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-H",
+          "qty": 21,
+          "unit_cost_rub": 550
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-14",
+      "doc_number": "П-0014",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-I",
+          "qty": 25,
+          "unit_cost_rub": 700
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-15",
+      "doc_number": "П-0015",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-J",
+          "qty": 26,
+          "unit_cost_rub": 400
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-16",
+      "doc_number": "П-0016",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-K",
+          "qty": 23,
+          "unit_cost_rub": 650
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-17",
+      "doc_number": "П-0017",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-L",
+          "qty": 23,
+          "unit_cost_rub": 500
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-18",
+      "doc_number": "П-0018",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-M",
+          "qty": 22,
+          "unit_cost_rub": 800
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-19",
+      "doc_number": "П-0019",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-N",
+          "qty": 22,
+          "unit_cost_rub": 600
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-20",
+      "doc_number": "П-0020",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-O",
+          "qty": 26,
+          "unit_cost_rub": 750
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-21",
+      "doc_number": "П-0021",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-P",
+          "qty": 36,
+          "unit_cost_rub": 300
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-22",
+      "doc_number": "П-0022",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-Q",
+          "qty": 22,
+          "unit_cost_rub": 400
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-23",
+      "doc_number": "П-0023",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-R",
+          "qty": 18,
+          "unit_cost_rub": 1400
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-24",
+      "doc_number": "П-0024",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-S",
+          "qty": 18,
+          "unit_cost_rub": 1600
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-25",
+      "doc_number": "П-0025",
+      "received_at": "2026-12-01",
+      "items": [
+        {
+          "sku": "SKU-T",
+          "qty": 17,
+          "unit_cost_rub": 900
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-26",
+      "doc_number": "П-0026",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-A",
+          "qty": 20,
+          "unit_cost_rub": 1100
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-27",
+      "doc_number": "П-0027",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-B",
+          "qty": 22,
+          "unit_cost_rub": 650
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-28",
+      "doc_number": "П-0028",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-C",
+          "qty": 13,
+          "unit_cost_rub": 1350
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-29",
+      "doc_number": "П-0029",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-D",
+          "qty": 18,
+          "unit_cost_rub": 980
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-30",
+      "doc_number": "П-0030",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-E",
+          "qty": 27,
+          "unit_cost_rub": 400
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-31",
+      "doc_number": "П-0031",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-F",
+          "qty": 13,
+          "unit_cost_rub": 2700
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-32",
+      "doc_number": "П-0032",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-G",
+          "qty": 22,
+          "unit_cost_rub": 490
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-33",
+      "doc_number": "П-0033",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-H",
+          "qty": 21,
+          "unit_cost_rub": 590
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-34",
+      "doc_number": "П-0034",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-I",
+          "qty": 25,
+          "unit_cost_rub": 740
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-35",
+      "doc_number": "П-0035",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-J",
+          "qty": 25,
+          "unit_cost_rub": 440
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-36",
+      "doc_number": "П-0036",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-K",
+          "qty": 22,
+          "unit_cost_rub": 690
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-37",
+      "doc_number": "П-0037",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-L",
+          "qty": 23,
+          "unit_cost_rub": 540
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-38",
+      "doc_number": "П-0038",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-M",
+          "qty": 22,
+          "unit_cost_rub": 840
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-39",
+      "doc_number": "П-0039",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-N",
+          "qty": 22,
+          "unit_cost_rub": 640
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-40",
+      "doc_number": "П-0040",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-O",
+          "qty": 26,
+          "unit_cost_rub": 790
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-41",
+      "doc_number": "П-0041",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-P",
+          "qty": 36,
+          "unit_cost_rub": 340
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-42",
+      "doc_number": "П-0042",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-Q",
+          "qty": 22,
+          "unit_cost_rub": 440
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-43",
+      "doc_number": "П-0043",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-R",
+          "qty": 18,
+          "unit_cost_rub": 1460
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-44",
+      "doc_number": "П-0044",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-S",
+          "qty": 17,
+          "unit_cost_rub": 1660
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-45",
+      "doc_number": "П-0045",
+      "received_at": "2026-12-09",
+      "items": [
+        {
+          "sku": "SKU-T",
+          "qty": 17,
+          "unit_cost_rub": 940
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-46",
+      "doc_number": "П-0046",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-A",
+          "qty": 20,
+          "unit_cost_rub": 1120
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-47",
+      "doc_number": "П-0047",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-B",
+          "qty": 21,
+          "unit_cost_rub": 670
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-48",
+      "doc_number": "П-0048",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-C",
+          "qty": 12,
+          "unit_cost_rub": 1380
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-49",
+      "doc_number": "П-0049",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-D",
+          "qty": 17,
+          "unit_cost_rub": 1000
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-50",
+      "doc_number": "П-0050",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-E",
+          "qty": 27,
+          "unit_cost_rub": 410
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-51",
+      "doc_number": "П-0051",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-F",
+          "qty": 13,
+          "unit_cost_rub": 2720
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-52",
+      "doc_number": "П-0052",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-G",
+          "qty": 22,
+          "unit_cost_rub": 530
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-53",
+      "doc_number": "П-0053",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-H",
+          "qty": 21,
+          "unit_cost_rub": 630
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-54",
+      "doc_number": "П-0054",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-I",
+          "qty": 25,
+          "unit_cost_rub": 780
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-55",
+      "doc_number": "П-0055",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-J",
+          "qty": 25,
+          "unit_cost_rub": 480
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-56",
+      "doc_number": "П-0056",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-K",
+          "qty": 22,
+          "unit_cost_rub": 730
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-57",
+      "doc_number": "П-0057",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-L",
+          "qty": 23,
+          "unit_cost_rub": 580
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-58",
+      "doc_number": "П-0058",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-M",
+          "qty": 21,
+          "unit_cost_rub": 880
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-59",
+      "doc_number": "П-0059",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-N",
+          "qty": 22,
+          "unit_cost_rub": 680
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-60",
+      "doc_number": "П-0060",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-O",
+          "qty": 26,
+          "unit_cost_rub": 830
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-61",
+      "doc_number": "П-0061",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-P",
+          "qty": 35,
+          "unit_cost_rub": 380
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-62",
+      "doc_number": "П-0062",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-Q",
+          "qty": 22,
+          "unit_cost_rub": 480
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-63",
+      "doc_number": "П-0063",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-R",
+          "qty": 18,
+          "unit_cost_rub": 1520
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-64",
+      "doc_number": "П-0064",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-S",
+          "qty": 17,
+          "unit_cost_rub": 1720
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-65",
+      "doc_number": "П-0065",
+      "received_at": "2026-12-19",
+      "items": [
+        {
+          "sku": "SKU-T",
+          "qty": 16,
+          "unit_cost_rub": 980
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-66",
+      "doc_number": "П-0066",
+      "received_at": "2026-12-26",
+      "items": [
+        {
+          "sku": "SKU-A",
+          "qty": 19,
+          "unit_cost_rub": 1150
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-67",
+      "doc_number": "П-0067",
+      "received_at": "2026-12-26",
+      "items": [
+        {
+          "sku": "SKU-B",
+          "qty": 21,
+          "unit_cost_rub": 700
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-68",
+      "doc_number": "П-0068",
+      "received_at": "2026-12-26",
+      "items": [
+        {
+          "sku": "SKU-C",
+          "qty": 12,
+          "unit_cost_rub": 1400
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-69",
+      "doc_number": "П-0069",
+      "received_at": "2026-12-26",
+      "items": [
+        {
+          "sku": "SKU-D",
+          "qty": 17,
+          "unit_cost_rub": 1020
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-70",
+      "doc_number": "П-0070",
+      "received_at": "2026-12-26",
+      "items": [
+        {
+          "sku": "SKU-E",
+          "qty": 27,
+          "unit_cost_rub": 420
+        }
+      ]
+    },
+    {
+      "external_doc_id": "receipt-71",
+      "doc_number": "П-0071",
+      "received_at": "2026-12-26",
+      "items": [
+        {
+          "sku": "SKU-F",
+          "qty": 13,
+          "unit_cost_rub": 2750
+        }
+      ]
     }
   ]
 }

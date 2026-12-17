@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test'
-import { getSales, getStock, getSummary } from '../src/domain/metrics'
+import { getReturns, getSales, getSummary } from '../src/domain/metrics'
 import { DEFAULT_PERIOD } from '../src/domain/period'
 import { createReturn } from '../src/domain/returns'
 import { createTestDb } from './helpers'
@@ -13,8 +13,7 @@ describe('returns', () => {
     expect(before?.cogs_rub).toBe(1000)
     expect(before?.expenses_rub).toBe(300)
 
-    const lotBefore = getStock(db).find((lot) => lot.received_at === '2026-12-03')
-    expect(lotBefore?.qty_left).toBe(1)
+    const stockQtyBefore = getSummary(db, { ...DEFAULT_PERIOD }).stock_qty
 
     createReturn(db, {
       source: 'manual',
@@ -34,8 +33,10 @@ describe('returns', () => {
     expect(after?.profit_rub).toBe(-150)
     expect(after?.margin).toBeNull()
 
-    const lotAfter = getStock(db).find((lot) => lot.received_at === '2026-12-03')
-    expect(lotAfter?.qty_left).toBe(2)
+    const restocked = getReturns(db).find((row) => row.external_doc_id === 'test-restock')
+    expect(restocked?.restock).toBe(1)
+    expect(restocked?.lots.map((lot) => [lot.received_at, lot.qty])).toEqual([['2026-12-03', 1]])
+    expect(getSummary(db, { ...DEFAULT_PERIOD }).stock_qty).toBe(stockQtyBefore + 1)
   })
 
   test('возврат в брак', () => {

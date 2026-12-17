@@ -28,18 +28,20 @@ describe('recalc', () => {
   })
 
   test('продажа без остатка', () => {
-    const db = createTestDb({ sales: false, expenses: false, returns: false })
-    const productB = db.query("SELECT id FROM products WHERE sku = 'SKU-B'").get() as { id: number }
+    const db = createTestDb(false)
+    const product = db.query("INSERT INTO products (sku, name) VALUES ('SKU-B', 'Набор носков, 3 пары')").run()
+    const productId = Number(product.lastInsertRowid)
+    createReceipt(db, { received_at: '2026-12-04', product_id: productId, qty: 5, unit_cost_rub: 600 })
 
     createSale(db, {
       sold_at: '2026-12-08',
       marketplace: 'ozon',
-      product_id: productB.id,
+      product_id: productId,
       qty: 6,
       unit_price_rub: 1200,
     })
 
-    const sale = getSales(db, { ...DEFAULT_PERIOD }).find((row) => row.product === 'Товар Б')
+    const sale = getSales(db, { ...DEFAULT_PERIOD }).find((row) => row.sku === 'SKU-B')
     expect(sale?.shortfall_qty).toBe(1)
     expect(sale?.cogs_rub).toBe(3000)
   })

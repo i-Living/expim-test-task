@@ -21,7 +21,7 @@ bun install
 Development (API on `:3000` + Vite on `:5173` with `/api` proxy):
 
 ```
-bun run seed        # recreate data/expim.db and load fixtures (21 documents)
+bun run seed        # recreate data/expim.db and load fixtures (2531 documents)
 bun run dev         # http://localhost:5173
 ```
 
@@ -62,7 +62,7 @@ Language switch RU/EN is in the header and persists in `localStorage`; numbers a
 - Money is stored as integer rubles (`_rub` columns); margin = profit / revenue, `null` on zero revenue.
 - Reporting SQL lives in `sql/` and is executed by `src/domain/metrics.ts`: `profit_by_sale.sql`, `stock.sql`, `expenses_by_marketplace.sql`.
 
-Reference numbers on the test dataset: with returns — revenue 4 200 ₽, COGS 3 000 ₽, expenses 1 020 ₽, profit 180 ₽, margin 4.29 %, stock 3 800 ₽; without returns — 6 900 / 4 000 / 1 290 / 1 610 ₽, margin 23.33 %. Both are asserted in `bun test`.
+Reference numbers from the assignment are asserted in `bun test`: `tests/fifo.test.ts` builds the assignment dataset through core operations and checks with returns — revenue 4 200 ₽, COGS 3 000 ₽, expenses 1 020 ₽, profit 180 ₽, margin 4.29 %, stock 3 800 ₽; without returns — 6 900 / 4 000 / 1 290 / 1 610 ₽, margin 23.33 %. Fixtures are extended with a larger demo dataset: 20 products (realistic names; the assignment SKU-A and SKU-B are «Футболка хлопковая» and «Набор носков, 3 пары»), 30 sales per product (600 sales, 15 per marketplace), 71 receipts, 20 returns and expenses for every sale. Its totals are revenue 1 615 500 ₽, COGS 942 400 ₽, expenses 476 336 ₽, profit 196 764 ₽, margin 12.18 %, stock 159 850 ₽, asserted in `tests/api.test.ts`.
 
 ## HTTP API
 
@@ -96,17 +96,18 @@ web/             Vite + React UI, shadcn/ui primitives in web/src/components/ui,
 sql/             profit_by_sale.sql, stock.sql, expenses_by_marketplace.sql
 fixtures/        ozon/*.json, wb/*.json (API-shaped), receipts.json (internal purchases)
 tests/           8 business-logic tests + api.test.ts (app.request(), in-memory SQLite)
-docs/            TZ.md (original assignment), PLAN.md (plan-spec), ANSWERS-3.md (part 3 answers)
+docs/            TZ.md (original assignment), PLAN.md (plan-spec), ANSWERS.md (all questions), ANSWERS-3.md (part 3 answers)
 ```
 
 ## Scope boundaries
 
-In scope: the prototype above on the test dataset from the assignment, with simulated marketplace API responses.
+In scope: the prototype above on the assignment dataset extended with a larger demo dataset, with simulated marketplace API responses.
 Out of scope: real marketplace accounts, auth and roles, taxes and overhead costs, payout reconciliation, multi-user work, mobile layout, dark theme, CI pipeline (the gate is local `bun run check`).
 
 ## Documents
 
 - [`docs/TZ.md`](docs/TZ.md) — the original assignment text, as received.
 - [`docs/PLAN.md`](docs/PLAN.md) — plan-spec (authoritative), including the decision table in §14 and per-phase run facts in §12.
-- [`docs/ANSWERS-3.md`](docs/ANSWERS-3.md) — answers to assignment part 3.
+- [`docs/ANSWERS.md`](docs/ANSWERS.md) — combined list of answers to every question and requirement in the assignment.
+- [`docs/ANSWERS-3.md`](docs/ANSWERS-3.md) — answers to assignment part 3 in full.
 - [`AGENTS.md`](AGENTS.md) — how to work in this repository: map, commands, conventions, invariants, boundaries.

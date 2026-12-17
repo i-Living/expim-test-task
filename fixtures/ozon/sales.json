@@ -5,14 +5,3900 @@
         "posting_number": "OZ-2026-0001",
         "sold_at": "2026-12-05",
         "items": [
-          { "product_id": 100001, "offer_id": "OZ-A-01", "name": "Товар А", "quantity": 2, "unit_price_rub": 1500 }
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 2,
+            "unit_price_rub": 1500
+          }
         ]
       },
       {
         "posting_number": "OZ-2026-0002",
         "sold_at": "2026-12-07",
         "items": [
-          { "product_id": 100002, "offer_id": "OZ-B-01", "name": "Товар Б", "quantity": 2, "unit_price_rub": 1200 }
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 2,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0003",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 2,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0004",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 3,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0005",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 2,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0006",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0007",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0008",
+        "sold_at": "2026-12-24",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0009",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 3,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0010",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 4,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0011",
+        "sold_at": "2026-12-21",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 3,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0012",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 1,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0013",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 2,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0014",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0015",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 2,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0016",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 1,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0017",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 2,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0018",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 1,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0019",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 2,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0020",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 2,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0021",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 2,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0022",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0023",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 3,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0024",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0025",
+        "sold_at": "2026-12-08",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 1,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0026",
+        "sold_at": "2026-12-09",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 1,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0027",
+        "sold_at": "2026-12-09",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 1,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0028",
+        "sold_at": "2026-12-09",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 1,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0029",
+        "sold_at": "2026-12-09",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 3,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0030",
+        "sold_at": "2026-12-09",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0031",
+        "sold_at": "2026-12-09",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 1,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0032",
+        "sold_at": "2026-12-09",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 1,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0033",
+        "sold_at": "2026-12-09",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 1,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0034",
+        "sold_at": "2026-12-09",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 1,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0035",
+        "sold_at": "2026-12-09",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 2,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0036",
+        "sold_at": "2026-12-10",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0037",
+        "sold_at": "2026-12-10",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 3,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0038",
+        "sold_at": "2026-12-10",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 2,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0039",
+        "sold_at": "2026-12-10",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 1,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0040",
+        "sold_at": "2026-12-10",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 1,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0041",
+        "sold_at": "2026-12-10",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 2,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0042",
+        "sold_at": "2026-12-10",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 2,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0043",
+        "sold_at": "2026-12-10",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0044",
+        "sold_at": "2026-12-10",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 2,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0045",
+        "sold_at": "2026-12-10",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 1,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0046",
+        "sold_at": "2026-12-11",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 1,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0047",
+        "sold_at": "2026-12-11",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 3,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0048",
+        "sold_at": "2026-12-11",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0049",
+        "sold_at": "2026-12-11",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 2,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0050",
+        "sold_at": "2026-12-11",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 2,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0051",
+        "sold_at": "2026-12-11",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 2,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0052",
+        "sold_at": "2026-12-11",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 3,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0053",
+        "sold_at": "2026-12-11",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 1,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0054",
+        "sold_at": "2026-12-11",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 3,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0055",
+        "sold_at": "2026-12-11",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 1,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0056",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 2,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0057",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 1,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0058",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 2,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0059",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 3,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0060",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 2,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0061",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 2,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0062",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 1,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0063",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 2,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0064",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 1,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0065",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0066",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 3,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0067",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 1,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0068",
+        "sold_at": "2026-12-12",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 1,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0069",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 2,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0070",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0071",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 1,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0072",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 1,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0073",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 3,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0074",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 1,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0075",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 2,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0076",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0077",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 4,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0078",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 5,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0079",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0080",
+        "sold_at": "2026-12-13",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 2,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0081",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0082",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0083",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 2,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0084",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 3,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0085",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 2,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0086",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 2,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0087",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0088",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 1,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0089",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 2,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0090",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 3,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0091",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 2,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0092",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 1,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0093",
+        "sold_at": "2026-12-14",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 2,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0094",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 2,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0095",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 3,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0096",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 1,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0097",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 1,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0098",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 2,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0099",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 2,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0100",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0101",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 3,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0102",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 1,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0103",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 3,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0104",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 1,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0105",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 2,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0106",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 2,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0107",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 4,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0108",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 1,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0109",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 2,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0110",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 1,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0111",
+        "sold_at": "2026-12-15",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 2,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0112",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 1,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0113",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 1,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0114",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 1,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0115",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 3,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0116",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 1,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0117",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 3,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0118",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 1,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0119",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 2,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0120",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0121",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 2,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0122",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 5,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0123",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 2,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0124",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 2,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0125",
+        "sold_at": "2026-12-16",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 1,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0126",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 1,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0127",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0128",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 2,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0129",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 2,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0130",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0131",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 2,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0132",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 3,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0133",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0134",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 4,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0135",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 1,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0136",
+        "sold_at": "2026-12-17",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 2,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0137",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 3,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0138",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 1,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0139",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 4,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0140",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 3,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0141",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 3,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0142",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 1,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0143",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 3,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0144",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 1,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0145",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 2,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0146",
+        "sold_at": "2026-12-18",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0147",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 1,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0148",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 1,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0149",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 2,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0150",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 1,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0151",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0152",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 2,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0153",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 3,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0154",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 2,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0155",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 1,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0156",
+        "sold_at": "2026-12-19",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 1,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0157",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0158",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 2,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0159",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 2,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0160",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0161",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 3,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0162",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 2,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0163",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 3,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0164",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 1,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0165",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 2,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0166",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 1,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0167",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 2,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0168",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 1,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0169",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0170",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 3,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0171",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0172",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 2,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0173",
+        "sold_at": "2026-12-20",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 2,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0174",
+        "sold_at": "2026-12-21",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 1,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0175",
+        "sold_at": "2026-12-21",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 2,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0176",
+        "sold_at": "2026-12-21",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 1,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0177",
+        "sold_at": "2026-12-21",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 1,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0178",
+        "sold_at": "2026-12-21",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 3,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0179",
+        "sold_at": "2026-12-21",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 3,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0180",
+        "sold_at": "2026-12-21",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0181",
+        "sold_at": "2026-12-21",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 3,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0182",
+        "sold_at": "2026-12-21",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 2,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0183",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0184",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 2,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0185",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 1,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0186",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 1,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0187",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 1,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0188",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 3,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0189",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 3,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0190",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 3,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0191",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 2,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0192",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 1,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0193",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0194",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0195",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 1,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0196",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 1,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0197",
+        "sold_at": "2026-12-22",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 1,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0198",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0199",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 2,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0200",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0201",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 3,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0202",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 1,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0203",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 2,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0204",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 2,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0205",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 2,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0206",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 3,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0207",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 3,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0208",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0209",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 3,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0210",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 2,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0211",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0212",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0213",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 5,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0214",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 5,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0215",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0216",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 2,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0217",
+        "sold_at": "2026-12-23",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 1,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0218",
+        "sold_at": "2026-12-24",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 1,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0219",
+        "sold_at": "2026-12-24",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0220",
+        "sold_at": "2026-12-24",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0221",
+        "sold_at": "2026-12-24",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 3,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0222",
+        "sold_at": "2026-12-24",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0223",
+        "sold_at": "2026-12-24",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 3,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0224",
+        "sold_at": "2026-12-24",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0225",
+        "sold_at": "2026-12-24",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 5,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0226",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 1,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0227",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0228",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 1,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0229",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 3,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0230",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 3,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0231",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 2,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0232",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 2,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0233",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 3,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0234",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 1,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0235",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 1,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0236",
+        "sold_at": "2026-12-25",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 2,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0237",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 1,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0238",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 1,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0239",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 1,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0240",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 5,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0241",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 1,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0242",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 1,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0243",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 1,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0244",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 1,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0245",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 1,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0246",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 2,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0247",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 1,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0248",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 1,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0249",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 2,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0250",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 2,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0251",
+        "sold_at": "2026-12-26",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 1,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0252",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 1,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0253",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100003,
+            "offer_id": "OZ-C-01",
+            "name": "Рюкзак городской 20 л",
+            "quantity": 1,
+            "unit_price_rub": 1990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0254",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100004,
+            "offer_id": "OZ-D-01",
+            "name": "Плед флисовый 130×160",
+            "quantity": 1,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0255",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 4,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0256",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0257",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 3,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0258",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 2,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0259",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0260",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 1,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0261",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 1,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0262",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 2,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0263",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100017,
+            "offer_id": "OZ-Q-01",
+            "name": "Кружка керамическая",
+            "quantity": 3,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0264",
+        "sold_at": "2026-12-27",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 1,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0265",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100005,
+            "offer_id": "OZ-E-01",
+            "name": "Термокружка 450 мл",
+            "quantity": 3,
+            "unit_price_rub": 590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0266",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 1,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0267",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0268",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 1,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0269",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 1,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0270",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 3,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0271",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 3,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0272",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100011,
+            "offer_id": "OZ-K-01",
+            "name": "Косметичка дорожная",
+            "quantity": 2,
+            "unit_price_rub": 1290
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0273",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 3,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0274",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 1,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0275",
+        "sold_at": "2026-12-28",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 1,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0276",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100001,
+            "offer_id": "OZ-A-01",
+            "name": "Футболка хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 1500
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0277",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 1,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0278",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100006,
+            "offer_id": "OZ-F-01",
+            "name": "Куртка зимняя",
+            "quantity": 2,
+            "unit_price_rub": 3990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0279",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 2,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0280",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100007,
+            "offer_id": "OZ-G-01",
+            "name": "Кепка бейсболка",
+            "quantity": 3,
+            "unit_price_rub": 890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0281",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 3,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0282",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100009,
+            "offer_id": "OZ-I-01",
+            "name": "Перчатки зимние",
+            "quantity": 2,
+            "unit_price_rub": 1390
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0283",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100012,
+            "offer_id": "OZ-L-01",
+            "name": "Сумка-шоппер хлопковая",
+            "quantity": 3,
+            "unit_price_rub": 990
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0284",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100015,
+            "offer_id": "OZ-O-01",
+            "name": "Подушка декоративная",
+            "quantity": 3,
+            "unit_price_rub": 1490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0285",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100016,
+            "offer_id": "OZ-P-01",
+            "name": "Свеча ароматическая",
+            "quantity": 3,
+            "unit_price_rub": 690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0286",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 1,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0287",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 1,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0288",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 1,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0289",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 1,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0290",
+        "sold_at": "2026-12-29",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 2,
+            "unit_price_rub": 1690
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0291",
+        "sold_at": "2026-12-30",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 3,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0292",
+        "sold_at": "2026-12-30",
+        "items": [
+          {
+            "product_id": 100002,
+            "offer_id": "OZ-B-01",
+            "name": "Набор носков, 3 пары",
+            "quantity": 3,
+            "unit_price_rub": 1200
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0293",
+        "sold_at": "2026-12-30",
+        "items": [
+          {
+            "product_id": 100008,
+            "offer_id": "OZ-H-01",
+            "name": "Шарф вязаный",
+            "quantity": 1,
+            "unit_price_rub": 1090
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0294",
+        "sold_at": "2026-12-30",
+        "items": [
+          {
+            "product_id": 100010,
+            "offer_id": "OZ-J-01",
+            "name": "Бутылка для воды 700 мл",
+            "quantity": 2,
+            "unit_price_rub": 790
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0295",
+        "sold_at": "2026-12-30",
+        "items": [
+          {
+            "product_id": 100013,
+            "offer_id": "OZ-M-01",
+            "name": "Органайзер для белья",
+            "quantity": 1,
+            "unit_price_rub": 1590
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0296",
+        "sold_at": "2026-12-30",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 1,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0297",
+        "sold_at": "2026-12-30",
+        "items": [
+          {
+            "product_id": 100014,
+            "offer_id": "OZ-N-01",
+            "name": "Полотенце махровое",
+            "quantity": 1,
+            "unit_price_rub": 1190
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0298",
+        "sold_at": "2026-12-30",
+        "items": [
+          {
+            "product_id": 100018,
+            "offer_id": "OZ-R-01",
+            "name": "Термос дорожный 1 л",
+            "quantity": 2,
+            "unit_price_rub": 2490
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0299",
+        "sold_at": "2026-12-30",
+        "items": [
+          {
+            "product_id": 100019,
+            "offer_id": "OZ-S-01",
+            "name": "Свитер вязаный",
+            "quantity": 2,
+            "unit_price_rub": 2890
+          }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0300",
+        "sold_at": "2026-12-30",
+        "items": [
+          {
+            "product_id": 100020,
+            "offer_id": "OZ-T-01",
+            "name": "Дождевик компактный",
+            "quantity": 1,
+            "unit_price_rub": 1690
+          }
         ]
       }
     ]

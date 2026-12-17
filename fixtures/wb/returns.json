@@ -9,6 +9,86 @@
       "refund_rub": 1500,
       "fee_refund_rub": 150,
       "restock": 1
+    },
+    {
+      "return_number": "WB-RET-0002",
+      "returned_at": "2026-12-18",
+      "srid": "WB-2026-0002",
+      "vendorCode": "WB-C-01",
+      "quantity": 1,
+      "refund_rub": 1990,
+      "fee_refund_rub": 298,
+      "restock": 1
+    },
+    {
+      "return_number": "WB-RET-0003",
+      "returned_at": "2026-12-13",
+      "srid": "WB-2026-0043",
+      "vendorCode": "WB-H-01",
+      "quantity": 1,
+      "refund_rub": 1090,
+      "fee_refund_rub": 164,
+      "restock": 0
+    },
+    {
+      "return_number": "WB-RET-0004",
+      "returned_at": "2026-12-26",
+      "srid": "WB-2026-0184",
+      "vendorCode": "WB-J-01",
+      "quantity": 1,
+      "refund_rub": 790,
+      "fee_refund_rub": 118,
+      "restock": 1
+    },
+    {
+      "return_number": "WB-RET-0005",
+      "returned_at": "2026-12-11",
+      "srid": "WB-2026-0019",
+      "vendorCode": "WB-L-01",
+      "quantity": 1,
+      "refund_rub": 990,
+      "fee_refund_rub": 148,
+      "restock": 1
+    },
+    {
+      "return_number": "WB-RET-0006",
+      "returned_at": "2026-12-21",
+      "srid": "WB-2026-0119",
+      "vendorCode": "WB-N-01",
+      "quantity": 1,
+      "refund_rub": 1190,
+      "fee_refund_rub": 178,
+      "restock": 0
+    },
+    {
+      "return_number": "WB-RET-0007",
+      "returned_at": "2026-12-29",
+      "srid": "WB-2026-0248",
+      "vendorCode": "WB-P-01",
+      "quantity": 1,
+      "refund_rub": 690,
+      "fee_refund_rub": 104,
+      "restock": 1
+    },
+    {
+      "return_number": "WB-RET-0008",
+      "returned_at": "2026-12-17",
+      "srid": "WB-2026-0078",
+      "vendorCode": "WB-R-01",
+      "quantity": 1,
+      "refund_rub": 2490,
+      "fee_refund_rub": 374,
+      "restock": 1
+    },
+    {
+      "return_number": "WB-RET-0009",
+      "returned_at": "2026-12-25",
+      "srid": "WB-2026-0203",
+      "vendorCode": "WB-T-01",
+      "quantity": 1,
+      "refund_rub": 1690,
+      "fee_refund_rub": 254,
+      "restock": 0
     }
   ]
 }

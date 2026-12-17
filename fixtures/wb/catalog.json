@@ -1,6 +1,124 @@
 {
   "cards": [
-    { "nmID": 200001, "vendorCode": "WB-A-01", "product_sku": "SKU-A", "title": "Товар А" },
-    { "nmID": 200002, "vendorCode": "WB-B-01", "product_sku": "SKU-B", "title": "Товар Б" }
+    {
+      "nmID": 200001,
+      "vendorCode": "WB-A-01",
+      "product_sku": "SKU-A",
+      "title": "Футболка хлопковая"
+    },
+    {
+      "nmID": 200002,
+      "vendorCode": "WB-B-01",
+      "product_sku": "SKU-B",
+      "title": "Набор носков, 3 пары"
+    },
+    {
+      "nmID": 200003,
+      "vendorCode": "WB-C-01",
+      "product_sku": "SKU-C",
+      "title": "Рюкзак городской 20 л"
+    },
+    {
+      "nmID": 200004,
+      "vendorCode": "WB-D-01",
+      "product_sku": "SKU-D",
+      "title": "Плед флисовый 130×160"
+    },
+    {
+      "nmID": 200005,
+      "vendorCode": "WB-E-01",
+      "product_sku": "SKU-E",
+      "title": "Термокружка 450 мл"
+    },
+    {
+      "nmID": 200006,
+      "vendorCode": "WB-F-01",
+      "product_sku": "SKU-F",
+      "title": "Куртка зимняя"
+    },
+    {
+      "nmID": 200007,
+      "vendorCode": "WB-G-01",
+      "product_sku": "SKU-G",
+      "title": "Кепка бейсболка"
+    },
+    {
+      "nmID": 200008,
+      "vendorCode": "WB-H-01",
+      "product_sku": "SKU-H",
+      "title": "Шарф вязаный"
+    },
+    {
+      "nmID": 200009,
+      "vendorCode": "WB-I-01",
+      "product_sku": "SKU-I",
+      "title": "Перчатки зимние"
+    },
+    {
+      "nmID": 200010,
+      "vendorCode": "WB-J-01",
+      "product_sku": "SKU-J",
+      "title": "Бутылка для воды 700 мл"
+    },
+    {
+      "nmID": 200011,
+      "vendorCode": "WB-K-01",
+      "product_sku": "SKU-K",
+      "title": "Косметичка дорожная"
+    },
+    {
+      "nmID": 200012,
+      "vendorCode": "WB-L-01",
+      "product_sku": "SKU-L",
+      "title": "Сумка-шоппер хлопковая"
+    },
+    {
+      "nmID": 200013,
+      "vendorCode": "WB-M-01",
+      "product_sku": "SKU-M",
+      "title": "Органайзер для белья"
+    },
+    {
+      "nmID": 200014,
+      "vendorCode": "WB-N-01",
+      "product_sku": "SKU-N",
+      "title": "Полотенце махровое"
+    },
+    {
+      "nmID": 200015,
+      "vendorCode": "WB-O-01",
+      "product_sku": "SKU-O",
+      "title": "Подушка декоративная"
+    },
+    {
+      "nmID": 200016,
+      "vendorCode": "WB-P-01",
+      "product_sku": "SKU-P",
+      "title": "Свеча ароматическая"
+    },
+    {
+      "nmID": 200017,
+      "vendorCode": "WB-Q-01",
+      "product_sku": "SKU-Q",
+      "title": "Кружка керамическая"
+    },
+    {
+      "nmID": 200018,
+      "vendorCode": "WB-R-01",
+      "product_sku": "SKU-R",
+      "title": "Термос дорожный 1 л"
+    },
+    {
+      "nmID": 200019,
+      "vendorCode": "WB-S-01",
+      "product_sku": "SKU-S",
+      "title": "Свитер вязаный"
+    },
+    {
+      "nmID": 200020,
+      "vendorCode": "WB-T-01",
+      "product_sku": "SKU-T",
+      "title": "Дождевик компактный"
+    }
   ]
 }

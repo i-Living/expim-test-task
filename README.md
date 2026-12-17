@@ -3,7 +3,7 @@
 Prototype of an internal management-analytics module for a marketplace business (Ozon + Wildberries):
 goods receipts, sales, returns, FIFO cost of goods sold, stock valuation, revenue / expenses / profit / margin per product and per marketplace, period filter, calculation drill-down, and adding new operations with automatic recalculation.
 
-**Status: phase 1 closed** — core domain, SQLite schema, fixture import, FIFO recalculation, returns and 8 business-logic tests are in place; API and UI phases are in progress (per-phase status in `docs/PLAN.md` §12). The authoritative document is [`docs/PLAN.md`](docs/PLAN.md) (Russian); if this file or [`AGENTS.md`](AGENTS.md) disagrees with the plan, the plan wins and the disagreement is fixed in the same change.
+**Status: phases 1–2 closed** — core domain, SQLite schema, fixture import, FIFO recalculation, returns, 9 tests and the Hono API (`/api/*`) are in place; the web UI phase is in progress (per-phase status in `docs/PLAN.md` §12). The authoritative document is [`docs/PLAN.md`](docs/PLAN.md) (Russian); if this file or [`AGENTS.md`](AGENTS.md) disagrees with the plan, the plan wins and the disagreement is fixed in the same change.
 
 **Repository:** https://github.com/i-Living/expim-test-task — work is done in `feature/*` branches, PRs go into `main`, gated by `bun run check` (see `AGENTS.md` → Git workflow and `docs/PLAN.md` §9 Gitflow).
 

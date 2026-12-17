@@ -1,3 +1,4 @@
+import { rmSync } from 'node:fs'
 import { join } from 'node:path'
 import { importFixtures } from './connectors/normalize'
 import { openDb } from './db/client'
@@ -6,6 +7,8 @@ import { getSummary } from './domain/metrics'
 import { DEFAULT_PERIOD } from './domain/period'
 
 const dbPath = process.env.EXPIM_DB ?? join(import.meta.dir, '../data/expim.db')
+
+for (const suffix of ['', '-wal', '-shm']) rmSync(`${dbPath}${suffix}`, { force: true })
 
 const db = openDb(dbPath)
 migrate(db)

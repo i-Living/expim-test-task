@@ -83,8 +83,21 @@ describe('api', () => {
 
     const salesRes = await app.request(`/api/sales?${query}`)
     expect(salesRes.status).toBe(200)
-    const sales = (await salesRes.json()) as { sale_item_id: number; sold_at: string; revenue_rub: number }[]
+    const sales = (await salesRes.json()) as {
+      sale_item_id: number
+      sold_at: string
+      revenue_rub: number
+      commission_rub: number
+      logistics_rub: number
+      advertising_rub: number
+      fee_refund_rub: number
+    }[]
     expect(sales.length).toBe(3)
+    expect(sales[0]?.commission_rub).toBe(300)
+    expect(sales[0]?.logistics_rub).toBe(100)
+    expect(sales[0]?.advertising_rub).toBe(150)
+    const wbSale = sales.find((row) => row.sold_at === '2026-12-06')
+    expect(wbSale?.fee_refund_rub).toBe(150)
 
     const detailRes = await app.request(`/api/sales/${sales[0]?.sale_item_id}`)
     expect(detailRes.status).toBe(200)

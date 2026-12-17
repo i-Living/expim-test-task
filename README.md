@@ -3,7 +3,7 @@
 Prototype of an internal management-analytics module for a marketplace business (Ozon + Wildberries):
 goods receipts, sales, returns, FIFO cost of goods sold, stock valuation, revenue / expenses / profit / margin per product and per marketplace, period filter, calculation drill-down, and adding new operations with automatic recalculation.
 
-**Status: phases 1–2 closed** — core domain, SQLite schema, fixture import, FIFO recalculation, returns, 9 tests and the Hono API (`/api/*`) are in place; the web UI phase is in progress (per-phase status in `docs/PLAN.md` §12). The authoritative document is [`docs/PLAN.md`](docs/PLAN.md) (Russian); if this file or [`AGENTS.md`](AGENTS.md) disagrees with the plan, the plan wins and the disagreement is fixed in the same change.
+**Status: phases 1–3 closed** — core domain, 9 tests, Hono API and the bilingual web UI (`bun run dev` → http://localhost:5173, `bun run build && bun run start` → http://localhost:3000) are in place; phases 4–6 remain (per-phase status in `docs/PLAN.md` §12). The authoritative document is [`docs/PLAN.md`](docs/PLAN.md) (Russian); if this file or [`AGENTS.md`](AGENTS.md) disagrees with the plan, the plan wins and the disagreement is fixed in the same change.
 
 **Repository:** https://github.com/i-Living/expim-test-task — work is done in `feature/*` branches, PRs go into `main`, gated by `bun run check` (see `AGENTS.md` → Git workflow and `docs/PLAN.md` §9 Gitflow).
 
@@ -19,7 +19,7 @@ goods receipts, sales, returns, FIFO cost of goods sold, stock valuation, revenu
 - Reporting SQL, automated tests, phases, risks, open questions (`docs/PLAN.md` §10–§15).
 - Toolchain: pinned current stable versions (decision 10), API tested through `app.request()` without a server; UI built from Tailwind CSS 4 and shadcn/ui primitives (decision 11); server state via TanStack Query 5 over `hc` (decision 12); considered-and-rejected options are listed in `docs/PLAN.md` §9.
 
-## Run (targets — become real as phases close)
+## Run
 
 ```
 bun install

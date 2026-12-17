@@ -89,6 +89,11 @@ export type SaleRow = ProfitBySaleRow & {
   unit_price_rub: number
   shortfall_qty: number
   available_qty: number
+  commission_rub: number
+  logistics_rub: number
+  advertising_rub: number
+  other_rub: number
+  fee_refund_rub: number
   margin: number | null
 }
 
@@ -287,8 +292,27 @@ export const getSales = (db: Database, query: ReportQuery): SaleRow[] => {
     sku: string
   }[]
   const extraById = new Map(extra.map((row) => [row.sale_item_id, row]))
+  const expenseRows = db
+    .query(
+      `SELECT sale_item_id, kind, SUM(amount_rub) AS amount_rub
+       FROM expenses
+       WHERE sale_item_id IS NOT NULL
+       GROUP BY sale_item_id, kind`,
+    )
+    .all() as { sale_item_id: number; kind: string; amount_rub: number }[]
+  const expensesByItem = new Map<number, Record<string, number>>()
+  for (const row of expenseRows) {
+    const current = expensesByItem.get(row.sale_item_id) ?? {}
+    current[row.kind] = row.amount_rub
+    expensesByItem.set(row.sale_item_id, current)
+  }
+  const feeRefundRows = db
+    .query('SELECT sale_item_id, SUM(fee_refund_rub) AS fee_refund_rub FROM return_items GROUP BY sale_item_id')
+    .all() as { sale_item_id: number; fee_refund_rub: number }[]
+  const feeRefundByItem = new Map(feeRefundRows.map((row) => [row.sale_item_id, row.fee_refund_rub]))
   return rows.map((row) => {
     const item = extraById.get(row.sale_item_id)
+    const breakdown = expensesByItem.get(row.sale_item_id) ?? {}
     return {
       ...row,
       sale_id: item?.sale_id ?? 0,
@@ -297,6 +321,11 @@ export const getSales = (db: Database, query: ReportQuery): SaleRow[] => {
       unit_price_rub: item?.unit_price_rub ?? 0,
       shortfall_qty: item?.shortfall_qty ?? 0,
       available_qty: row.sold_qty - row.returned_qty,
+      commission_rub: breakdown.commission ?? 0,
+      logistics_rub: breakdown.logistics ?? 0,
+      advertising_rub: breakdown.advertising ?? 0,
+      other_rub: breakdown.other ?? 0,
+      fee_refund_rub: feeRefundByItem.get(row.sale_item_id) ?? 0,
       margin: marginOf(row.profit_rub, row.revenue_rub),
     }
   })

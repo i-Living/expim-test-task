@@ -7,6 +7,7 @@ Working rules for this repository. The authoritative specification is [`docs/PLA
 - `docs/TZ.md` — the original assignment text (source of truth for requirements).
 - `docs/PLAN.md` — plan-spec: architecture, data model, metrics, FIFO and return rules, phases, risks, decisions.
 - `docs/ANSWERS-3.md` — answers to assignment part 3 (written in phase 5).
+- `docs/ANSWERS.md` — combined list of answers to every question and requirement in `docs/TZ.md`.
 - `.agents/plans/start-prompt.md` — start prompt for an implementation agent (English).
 - `.gitignore` — excludes `node_modules/`, `data/`, `web/dist/`, `.env*`.
 - `src/db/` — schema, SQLite client, migrations.
@@ -56,7 +57,7 @@ The official `hono` skill (from `honojs/skills`) is installed in the Hermes dev 
 - Margin is `profit / revenue`; zero revenue yields `null`, never `0` or `NaN`. Compare money in rubles, percentages only for display.
 - Returns: `restock = 1` puts the units back into the original lot(s) (`return_item_lots`, one row per lot, reverse allocation order) and reduces the allocation; `restock = 0` scraps it — COGS stays, stock does not grow, `scrapped_qty` shows it. `fee_refund_rub` reduces the sale's expenses. Recalculation replays events in date order (sales at `sold_at`, restock returns at `returned_at`; on the same date sales first) so a returned unit is available to sales dated on or after `returned_at`. Validation: total returned qty per sale item <= sold qty, `returned_at` >= `sold_at`, restock qty <= allocated qty; violations -> 400.
 - Remove superseded code in the same change; no dead alternatives left behind.
-- Prompts and code comments in English; user-facing UI text in Russian and English; `docs/PLAN.md` in Russian.
+- Prompts and code comments in English; user-facing UI text in Russian and English; `docs/PLAN.md` and `README.md` in Russian.
 - HTTP layer: Hono 5 (`hono@^5.0.3`, ESM-only — `moduleResolution: "bundler"`) app in `src/api/routes.ts` (`new Hono()`, exports `AppType`) served through `app.fetch` in `Bun.serve`; static files via `Bun.file` (no `@hono/bun` adapter); zod 4 validates report queries (`reportQuerySchema`: `from`, `to`, optional `marketplace`) and POST bodies via `@hono/zod-validator` — invalid input -> 400, unknown reference id / missing sale -> 404; `hono/logger` + `app.onError` return one JSON error shape; `web/src/api.ts` calls the API through `hc<AppType>` from `hono/client`.
 - UI: Tailwind CSS 4 via `@tailwindcss/vite` (CSS-first: `@import "tailwindcss"` + `@theme` tokens in `web/src/index.css`); shadcn/ui primitives live in `web/src/components/ui/` and are added with the `shadcn` CLI, not imported as a runtime UI kit; `components.json` uses base `base` (Base UI) — do not switch to `ui-sdk` (UI SDK is beta), `radix` or `aria`; use `cn` from the `cn` package (re-exported by `web/src/lib/utils.ts`). Loading/error/empty states, KPI click, form fields and block-to-API mapping are specified in `docs/PLAN.md` §9.
 - Data fetching: TanStack Query 5 over the typed `hc` client — `QueryClientProvider` in `web/src/main.tsx`, `useQuery` keyed by (endpoint, period, marketplace), `useMutation` for POST; invalidate the whole cache after any mutation (recalculation changes every report).

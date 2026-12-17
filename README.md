@@ -1,113 +1,114 @@
-# EXPIM — management analytics prototype
+# EXPIM — прототип управленческой аналитики
 
-Prototype of an internal management-analytics module for a marketplace business (Ozon + Wildberries):
-goods receipts, sales, returns, FIFO cost of goods sold, stock valuation, revenue / expenses / profit / margin per product and per marketplace, period filter, calculation drill-down, and adding new operations with automatic recalculation.
+Прототип внутреннего модуля управленческой аналитики для товарного бизнеса на маркетплейсах (Ozon + Wildberries): поступления товаров, продажи, возвраты, себестоимость по FIFO, стоимость остатков, выручка / расходы / прибыль / маржинальность по товарам и площадкам, фильтр по периоду, детализация расчётов и добавление новых операций с автоматическим пересчётом.
 
-The authoritative document is [`docs/PLAN.md`](docs/PLAN.md) (Russian); if this file or [`AGENTS.md`](AGENTS.md) disagrees with the plan, the plan wins and the disagreement is fixed in the same change.
+**Онлайн-демо:** https://expim.devyourmind.ru
 
-**Repository:** https://github.com/i-Living/expim-test-task — work is done in `feature/*` branches, PRs go into `main`, gated by `bun run check` (see `AGENTS.md` → Git workflow and `docs/PLAN.md` §9 Gitflow).
+Авторитетный документ — [`docs/PLAN.md`](docs/PLAN.md); если этот файл или [`AGENTS.md`](AGENTS.md) расходятся с планом, прав план, а расхождение правится в том же изменении.
 
-**Stack:** Bun 1.4 + `bun:sqlite` backend (Hono 5 routes served by `Bun.serve`, zod 4 validation on query and POST, typed `hc` API client), Vite 8 (Rolldown) + React 19.3 + TypeScript + Tailwind CSS 4 + shadcn/ui (Base UI) + TanStack Query 5 frontend, SQLite file database, Biome 2.6 for lint and format. Money is stored as integer rubles; the interface is bilingual (RU / EN).
+**Репозиторий:** https://github.com/i-Living/expim-test-task — работа идёт в ветках `feature/*`, PR — в `main`, гейт — `bun run check` (см. `AGENTS.md` → Git workflow и `docs/PLAN.md` §9 Gitflow).
 
-## Run
+**Стек:** бэкенд — Bun 1.4 + `bun:sqlite` (роуты Hono 5 через `Bun.serve`, валидация zod 4 на query и POST, типизированный клиент `hc`); фронтенд — Vite 8 (Rolldown) + React 19.3 + TypeScript + Tailwind CSS 4 + shadcn/ui (Base UI) + TanStack Query 5; база — файл SQLite; линт и формат — Biome 2.6. Деньги хранятся в целых рублях; интерфейс двуязычный (RU / EN).
 
-`~/.bun/bin/bun` (bun 1.4.4) is not on the default PATH in this environment:
+## Запуск
+
+`~/.bun/bin/bun` (bun 1.4.4) не входит в PATH по умолчанию в этом окружении:
 
 ```
 export PATH="$HOME/.bun/bin:$PATH"
 bun install
 ```
 
-Development (API on `:3000` + Vite on `:5173` with `/api` proxy):
+Режим разработки (API на `:3000` + Vite на `:5173` с прокси `/api`):
 
 ```
-bun run seed        # recreate data/expim.db and load fixtures (2531 documents)
+bun run seed        # пересоздать data/expim.db и загрузить фикстуры (2531 документ)
 bun run dev         # http://localhost:5173
 ```
 
-Production-style single process (serves the built UI and `/api` on `:3000`):
+Один процесс, как в продакшне (раздаёт собранный интерфейс и `/api` на `:3000`):
 
 ```
 bun run build       # vite build -> web/dist
 bun run start       # http://localhost:3000
 ```
 
-Other commands:
+Остальные команды:
 
 ```
-bun run dev:api     # backend only, :3000 (bun --watch)
-bun run dev:web     # frontend only, :5173
-bun test            # 9 tests on in-memory SQLite (API via app.request())
+bun run dev:api     # только бэкенд, :3000 (bun --watch)
+bun run dev:web     # только интерфейс, :5173
+bun test            # 9 тестов на in-memory SQLite (API через app.request())
 bun run check       # tsc --noEmit + biome check + bun test --coverage
 ```
 
-The server also migrates the database and imports fixtures automatically when the database is empty, so `bun run dev` works on a fresh checkout without a manual seed.
+Сервер сам применяет схему и импортирует фикстуры, если база пустая, поэтому `bun run dev` работает на чистом клоне без ручного `seed`.
 
-What you see on the screen (one vertically scrolling page):
+Что видно на экране (одна страница с вертикальной прокруткой):
 
-1. Period bar (default 2026-12-01 … 2026-12-31) and marketplace filter.
-2. KPI strip — revenue, COGS, expenses, profit, margin, stock value, each labelled with its definition; every figure is a button that opens a sheet with the sale lines behind it (stock scrolls to the stock block).
-3. Profit by product, sorted by profit, including products without sales (margin shown as `—`).
-4. By marketplace — the same money per channel plus the expense structure (commission, logistics, advertising).
-5. Stock — FIFO lots: product, received date, quantity left, unit cost, value.
-6. Operations feed — receipts, sales and returns by date descending; clicking a sale expands `SaleDetail` (FIFO lot allocations, expenses by kind, returns with refund, returned commission and whether the unit went back to a lot or was scrapped, shortfall badge, totals). Below the feed are forms for a new receipt, sale and return; submitting invalidates the whole query cache and every figure recalculates. A sale that exceeds available stock is allowed and flagged as a shortfall warning.
+1. Полоса периода (по умолчанию 2026-12-01 … 2026-12-31) и фильтр площадки.
+2. KPI-строка — выручка, себестоимость, расходы, прибыль, маржинальность, стоимость остатков; у каждой цифры есть подпись с определением, и каждая цифра — кнопка, открывающая модальное окно со строками продаж, из которых она сложилась (у «В остатках» — переход к блоку остатков).
+3. Прибыль по товарам, сортировка по прибыли, включая товары без продаж (маржа показывается как `—`).
+4. По площадкам — те же деньги в разрезе каналов плюс структура расходов (комиссия, логистика, реклама).
+5. Остатки — партии FIFO: товар, дата поступления, остаток, цена закупки, стоимость.
+6. Лента операций — поступления, продажи и возвраты по убыванию даты; клик по продаже раскрывает `SaleDetail` (списания по партиям FIFO, расходы по видам, возвраты с суммой возврата, возвращённой комиссией и признаком «в партию / в брак», бейдж нехватки, итоги). Под лентой — формы нового поступления, продажи и возврата; после отправки кэш запросов инвалидируется, и все показатели пересчитываются. Продажа сверх остатка разрешена и помечается предупреждением о нехватке.
 
-Language switch RU/EN is in the header and persists in `localStorage`; numbers and dates follow the locale.
+Переключатель языка RU/EN находится в шапке и сохраняется в `localStorage`; числа и даты форматируются по локали.
 
-## Data model and calculation rules
+## Модель данных и правила расчёта
 
-- Facts are append/upsert by `(source, external_doc_id)`: receipts, sales, returns, expenses. Marketplace fixtures (`fixtures/ozon/*.json`, `fixtures/wb/*.json`) are shaped like API responses and imported through mock connectors (`src/connectors/`); raw payloads stay in `raw_payloads` with a content hash, so re-import is idempotent (`POST /api/import/fixtures` → `{ inserted, updated, unchanged }`). Internal purchase receipts live in `fixtures/receipts.json`.
-- Lots are `receipt_items` ordered by `(received_at, id)`. `sale_item_allocations` is a recomputed projection and the only source of COGS. Any mutation triggers a full deterministic chronological replay in one transaction: sales by `sold_at`, restock returns by `returned_at`, sales first on the same date.
-- Returns: `restock = 1` returns units into the original lots from `return_item_lots` (distributed in reverse allocation order) and reduces the allocation — COGS drops, stock grows; `restock = 0` scraps the unit — COGS stays and stock does not grow (`scrapped_qty`). `fee_refund_rub` reduces the sale's expenses. Validation: returned quantity per sale line ≤ sold quantity, `returned_at` ≥ `sold_at`, restock quantity ≤ allocated quantity; violations return 400.
-- Money is stored as integer rubles (`_rub` columns); margin = profit / revenue, `null` on zero revenue.
-- Reporting SQL lives in `sql/` and is executed by `src/domain/metrics.ts`: `profit_by_sale.sql`, `stock.sql`, `expenses_by_marketplace.sql`.
+- Факты добавляются и обновляются по `(source, external_doc_id)`: поступления, продажи, возвраты, расходы. Фикстуры площадок (`fixtures/ozon/*.json`, `fixtures/wb/*.json`) имеют форму ответов API и импортируются через коннекторы-заглушки (`src/connectors/`); сырые данные остаются в `raw_payloads` с хешем содержимого, поэтому повторный импорт идемпотентен (`POST /api/import/fixtures` → `{ inserted, updated, unchanged }`). Внутренние поступления хранятся в `fixtures/receipts.json`.
+- Партии — это `receipt_items` в порядке `(received_at, id)`. `sale_item_allocations` — пересчитываемая проекция и единственный источник себестоимости (COGS). Любое изменение запускает полный детерминированный хронологический пересчёт в одной транзакции: продажи по `sold_at`, возвраты в остаток по `returned_at`, при равной дате сначала продажи.
+- Возвраты: `restock = 1` возвращает единицы в исходные партии из `return_item_lots` (в порядке, обратном списанию) и уменьшает списание — COGS падает, остаток растёт; `restock = 0` списывает единицу в брак — COGS остаётся, остаток не растёт (`scrapped_qty`). `fee_refund_rub` уменьшает расходы продажи. Валидация: возвращённое количество по строке продажи ≤ проданного, `returned_at` ≥ `sold_at`, количество возврата в остаток ≤ списанного; нарушения → 400.
+- Деньги хранятся в целых рублях (колонки `_rub`); маржа = прибыль / выручка, при нулевой выручке — `null`.
+- Отчётные SQL лежат в `sql/` и исполняются кодом `src/domain/metrics.ts`: `profit_by_sale.sql`, `stock.sql`, `expenses_by_marketplace.sql`.
 
-Reference numbers from the assignment are asserted in `bun test`: `tests/fifo.test.ts` builds the assignment dataset through core operations and checks with returns — revenue 4 200 ₽, COGS 3 000 ₽, expenses 1 020 ₽, profit 180 ₽, margin 4.29 %, stock 3 800 ₽; without returns — 6 900 / 4 000 / 1 290 / 1 610 ₽, margin 23.33 %. Fixtures are extended with a larger demo dataset: 20 products (realistic names; the assignment SKU-A and SKU-B are «Футболка хлопковая» and «Набор носков, 3 пары»), 30 sales per product (600 sales, 15 per marketplace), 71 receipts, 20 returns and expenses for every sale. Its totals are revenue 1 615 500 ₽, COGS 942 400 ₽, expenses 476 336 ₽, profit 196 764 ₽, margin 12.18 %, stock 159 850 ₽, asserted in `tests/api.test.ts`.
+Эталонные числа из задания проверяются в `bun test`: `tests/fifo.test.ts` собирает набор задания операциями ядра и проверяет с возвратами — выручка 4 200 ₽, себестоимость 3 000 ₽, расходы 1 020 ₽, прибыль 180 ₽, маржа 4,29 %, остаток 3 800 ₽; без возвратов — 6 900 / 4 000 / 1 290 / 1 610 ₽, маржа 23,33 %. Фикстуры расширены демонстрационным набором: 20 товаров (реальные названия; SKU-A и SKU-B из задания — «Футболка хлопковая» и «Набор носков, 3 пары»), по 30 продаж на товар (600 продаж, по 15 на площадку), 71 поступление, 20 возвратов и расходы по каждой продаже. Его итоги: выручка 1 615 500 ₽, себестоимость 942 400 ₽, расходы 476 336 ₽, прибыль 196 764 ₽, маржа 12,18 %, остатки 159 850 ₽ — проверяются в `tests/api.test.ts`.
 
 ## HTTP API
 
-GET endpoints (report queries take `from`, `to` as `YYYY-MM-DD`, optional `marketplace=ozon|wb`; `:id` in `/api/sales/:id` is `sale_item_id`):
+GET-эндпоинты (отчётные запросы принимают `from`, `to` в формате `YYYY-MM-DD` и опциональный `marketplace=ozon|wb`; `:id` в `/api/sales/:id` — это `sale_item_id`):
 
-- `GET /api/summary` — revenue, COGS, expenses, profit, margin, stock value.
-- `GET /api/products` — per-product metrics and stock (products without sales included, margin `null`).
-- `GET /api/marketplaces` — per-marketplace metrics and expense breakdown by kind.
-- `GET /api/sales` — sale line registry (quantity, returned, revenue, COGS, expenses by kind, profit, margin).
-- `GET /api/sales/:id` — sale line detail: documents, FIFO allocations, expenses, returns, totals.
-- `GET /api/receipts` / `GET /api/stock` / `GET /api/returns` — registries without a period.
+- `GET /api/summary` — выручка, себестоимость, расходы, прибыль, маржа, стоимость остатков.
+- `GET /api/products` — показатели и остатки по товарам (товары без продаж включены, маржа `null`).
+- `GET /api/marketplaces` — показатели по площадкам и расшифровка расходов по видам.
+- `GET /api/sales` — реестр строк продаж (количество, возвращено, выручка, себестоимость, расходы по видам, прибыль, маржа).
+- `GET /api/sales/:id` — детализация строки продажи: документы, списания по FIFO, расходы, возвраты, итоги.
+- `GET /api/receipts` / `GET /api/stock` / `GET /api/returns` — реестры без периода.
 
-POST endpoints (manual operations get `source = 'manual'`, `external_doc_id = 'manual:<uuid>'`):
+POST-эндпоинты (ручные операции получают `source = 'manual'`, `external_doc_id = 'manual:<uuid>'`):
 
 - `POST /api/receipts` — `{ received_at, doc_number?, product_id, qty, unit_cost_rub }` → 201 `{ id }`.
 - `POST /api/sales` — `{ sold_at, marketplace, doc_number?, product_id, qty, unit_price_rub }` → 201 `{ id }`.
 - `POST /api/returns` — `{ returned_at, sale_item_id, qty, refund_rub, fee_refund_rub, restock }` → 201 `{ id }`.
-- `POST /api/import/fixtures` — re-import fixtures → `{ inserted, updated, unchanged }`.
+- `POST /api/import/fixtures` — повторный импорт фикстур → `{ inserted, updated, unchanged }`.
 
-Errors use one JSON shape: `{ "error": { "code": "validation_error" | "not_found" | "internal_error", "message": "..." } }`.
+Ошибки имеют единый JSON-формат: `{ "error": { "code": "validation_error" | "not_found" | "internal_error", "message": "..." } }`.
 
-## Project layout
+## Структура проекта
 
 ```
-src/db/          schema.sql, client (foreign_keys, WAL, savepoint transactions), migrate
+src/db/          schema.sql, client (foreign_keys, WAL, savepoint-транзакции), migrate
 src/domain/      money, fifo, recalc, returns, records, metrics, period, errors, types
-src/connectors/  mock.ts (fetchPeriod reading fixtures), normalize.ts (raw payloads, upsert, import)
-src/api/         routes.ts (Hono 5 app, zod schemas, error shape), server.ts (Bun.serve + static)
-src/seed.ts      recreate data/expim.db and import fixtures
-web/             Vite + React UI, shadcn/ui primitives in web/src/components/ui, i18n.ts, api.ts
+src/connectors/  mock.ts (fetchPeriod читает фикстуры), normalize.ts (raw payloads, upsert, import)
+src/api/         routes.ts (Hono 5 app, zod-схемы, формат ошибок), server.ts (Bun.serve + статика)
+src/seed.ts      пересоздать data/expim.db и импортировать фикстуры
+web/             интерфейс Vite + React, примитивы shadcn/ui в web/src/components/ui, i18n.ts, api.ts
 sql/             profit_by_sale.sql, stock.sql, expenses_by_marketplace.sql
-fixtures/        ozon/*.json, wb/*.json (API-shaped), receipts.json (internal purchases)
-tests/           8 business-logic tests + api.test.ts (app.request(), in-memory SQLite)
-docs/            TZ.md (original assignment), PLAN.md (plan-spec), ANSWERS.md (all questions), ANSWERS-3.md (part 3 answers)
+fixtures/        ozon/*.json, wb/*.json (в форме API), receipts.json (внутренние поступления)
+tests/           8 тестов бизнес-логики + api.test.ts (app.request(), in-memory SQLite)
+docs/            TZ.md (текст задания), PLAN.md (план-спека), ANSWERS.md (все ответы), ANSWERS-3.md (ответы на Задание 3)
 ```
 
-## Scope boundaries
+## Границы объёма
 
-In scope: the prototype above on the assignment dataset extended with a larger demo dataset, with simulated marketplace API responses.
-Out of scope: real marketplace accounts, auth and roles, taxes and overhead costs, payout reconciliation, multi-user work, mobile layout, dark theme, CI pipeline (the gate is local `bun run check`).
+В объёме: описанный прототип на данных задания, расширенных демонстрационным набором, с имитацией ответов API маркетплейсов.
+Вне объёма: реальные кабинеты маркетплейсов, авторизация и роли, налоги и общехозяйственные расходы, сверка выплат, многопользовательская работа, мобильная вёрстка, тёмная тема, CI-пайплайн (гейт — локальный `bun run check`).
 
-## Documents
+## Документы
 
-- [`docs/TZ.md`](docs/TZ.md) — the original assignment text, as received.
-- [`docs/PLAN.md`](docs/PLAN.md) — plan-spec (authoritative), including the decision table in §14 and per-phase run facts in §12.
-- [`docs/ANSWERS.md`](docs/ANSWERS.md) — combined list of answers to every question and requirement in the assignment.
-- [`docs/ANSWERS-3.md`](docs/ANSWERS-3.md) — answers to assignment part 3 in full.
-- [`AGENTS.md`](AGENTS.md) — how to work in this repository: map, commands, conventions, invariants, boundaries.
+- [`docs/TZ.md`](docs/TZ.md) — исходный текст задания, как получен.
+- [`docs/PLAN.md`](docs/PLAN.md) — план-спека (авторитетная), включая таблицу решений в §14 и факты прогонов по фазам в §12.
+- [`docs/ANSWERS.md`](docs/ANSWERS.md) — сводный список ответов на все вопросы и требования задания.
+- [`docs/ANSWERS-3.md`](docs/ANSWERS-3.md) — развёрнутые ответы на Задание №3.
+- [`AGENTS.md`](AGENTS.md) — правила работы в репозитории: карта, команды, соглашения, инварианты, границы.

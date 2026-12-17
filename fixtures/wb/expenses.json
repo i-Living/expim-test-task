@@ -1,0 +1,31 @@
+{
+  "report": [
+    {
+      "expense_id": "WB-EXP-0001",
+      "srid": "WB-2026-0001",
+      "vendorCode": "WB-A-01",
+      "kind": "commission",
+      "amount_rub": 150,
+      "period_from": "2026-12-01",
+      "period_to": "2026-12-31"
+    },
+    {
+      "expense_id": "WB-EXP-0002",
+      "srid": "WB-2026-0001",
+      "vendorCode": "WB-A-01",
+      "kind": "logistics",
+      "amount_rub": 50,
+      "period_from": "2026-12-01",
+      "period_to": "2026-12-31"
+    },
+    {
+      "expense_id": "WB-EXP-0003",
+      "srid": "WB-2026-0001",
+      "vendorCode": "WB-A-01",
+      "kind": "advertising",
+      "amount_rub": 100,
+      "period_from": "2026-12-01",
+      "period_to": "2026-12-31"
+    }
+  ]
+}

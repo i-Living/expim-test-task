@@ -1,0 +1,16 @@
+{
+  "result": {
+    "items": [
+      {
+        "return_number": "OZ-RET-0001",
+        "returned_at": "2026-12-09",
+        "posting_number": "OZ-2026-0002",
+        "offer_id": "OZ-B-01",
+        "quantity": 1,
+        "refund_rub": 1200,
+        "fee_refund_rub": 120,
+        "restock": 0
+      }
+    ]
+  }
+}

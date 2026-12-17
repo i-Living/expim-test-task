@@ -1,0 +1,20 @@
+{
+  "result": {
+    "items": [
+      {
+        "posting_number": "OZ-2026-0001",
+        "sold_at": "2026-12-05",
+        "items": [
+          { "product_id": 100001, "offer_id": "OZ-A-01", "name": "Товар А", "quantity": 2, "unit_price_rub": 1500 }
+        ]
+      },
+      {
+        "posting_number": "OZ-2026-0002",
+        "sold_at": "2026-12-07",
+        "items": [
+          { "product_id": 100002, "offer_id": "OZ-B-01", "name": "Товар Б", "quantity": 2, "unit_price_rub": 1200 }
+        ]
+      }
+    ]
+  }
+}

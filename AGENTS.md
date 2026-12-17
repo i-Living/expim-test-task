@@ -10,12 +10,12 @@ Working rules for this repository. The authoritative specification is [`docs/PLA
 - `.agents/plans/start-prompt.md` — start prompt for an implementation agent (English).
 - `.gitignore` — excludes `node_modules/`, `data/`, `web/dist/`, `.env*`.
 - `src/db/` — schema, SQLite client, migrations.
-- `src/domain/` — pure logic: money, FIFO allocation, returns, recalculation, metrics, period.
+- `src/domain/` — pure logic: money, FIFO allocation, returns, recalculation, metrics, period, plus record creation helpers (`records.ts`, `errors.ts`, `types.ts`).
 - `src/connectors/` — connector contract and mock connectors reading `fixtures/`.
 - `src/api/` — HTTP endpoints: Hono 5 app in `routes.ts` (`app.fetch` in `Bun.serve`, port 3000; zod validation, `hono/logger`, JSON errors via `onError`), static `web/dist` via `Bun.file`.
 - `web/` — Vite 8 + React 19.3 + TypeScript with Tailwind CSS 4 + shadcn/ui (Base UI, base `base`) + TanStack Query 5, bilingual (RU / EN) via `web/src/i18n.ts`; `components.json`, primitives in `web/src/components/ui/`, `cn` from the `cn` package re-exported by `web/src/lib/utils.ts`.
 - `sql/` — reporting queries executed by the application code.
-- `fixtures/` — test dataset in marketplace response shape, plus the two returns from decision 7.
+- `fixtures/` — test dataset in marketplace response shape, plus the two returns from decision 7 and `fixtures/receipts.json` (internal purchase documents, not a marketplace API).
 - `tests/` — business-logic and API tests (`app.request()`) on in-memory SQLite.
 
 ## Git workflow (gitflow, decision 13)
@@ -28,7 +28,7 @@ Working rules for this repository. The authoritative specification is [`docs/PLA
 
 ## Commands
 
-Status: no code exists yet — every command below is a target until its phase closes (see `docs/PLAN.md` §12).
+Status: phase 1 closed — `bun test`, `bun run seed`, `bun run check` work; `dev`/`build`/`start` become real as phases 2–3 close (see `docs/PLAN.md` §12).
 
 ```
 bun install

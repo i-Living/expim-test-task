@@ -1,0 +1,8 @@
+{
+  "result": {
+    "items": [
+      { "product_id": 100001, "offer_id": "OZ-A-01", "product_sku": "SKU-A", "name": "Товар А" },
+      { "product_id": 100002, "offer_id": "OZ-B-01", "product_sku": "SKU-B", "name": "Товар Б" }
+    ]
+  }
+}

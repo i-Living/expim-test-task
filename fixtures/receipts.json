@@ -1,0 +1,23 @@
+{
+  "source": "manual",
+  "receipts": [
+    {
+      "external_doc_id": "receipt-1",
+      "doc_number": "П-0001",
+      "received_at": "2026-12-01",
+      "items": [{ "sku": "SKU-A", "qty": 1, "unit_cost_rub": 800 }]
+    },
+    {
+      "external_doc_id": "receipt-2",
+      "doc_number": "П-0002",
+      "received_at": "2026-12-03",
+      "items": [{ "sku": "SKU-A", "qty": 3, "unit_cost_rub": 1000 }]
+    },
+    {
+      "external_doc_id": "receipt-3",
+      "doc_number": "П-0003",
+      "received_at": "2026-12-04",
+      "items": [{ "sku": "SKU-B", "qty": 5, "unit_cost_rub": 600 }]
+    }
+  ]
+}

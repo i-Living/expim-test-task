@@ -1,0 +1,60 @@
+{
+  "result": {
+    "items": [
+      {
+        "expense_id": "OZ-EXP-0001",
+        "posting_number": "OZ-2026-0001",
+        "offer_id": "OZ-A-01",
+        "kind": "commission",
+        "amount_rub": 300,
+        "period_from": "2026-12-01",
+        "period_to": "2026-12-31"
+      },
+      {
+        "expense_id": "OZ-EXP-0002",
+        "posting_number": "OZ-2026-0001",
+        "offer_id": "OZ-A-01",
+        "kind": "logistics",
+        "amount_rub": 100,
+        "period_from": "2026-12-01",
+        "period_to": "2026-12-31"
+      },
+      {
+        "expense_id": "OZ-EXP-0003",
+        "posting_number": "OZ-2026-0001",
+        "offer_id": "OZ-A-01",
+        "kind": "advertising",
+        "amount_rub": 150,
+        "period_from": "2026-12-01",
+        "period_to": "2026-12-31"
+      },
+      {
+        "expense_id": "OZ-EXP-0004",
+        "posting_number": "OZ-2026-0002",
+        "offer_id": "OZ-B-01",
+        "kind": "commission",
+        "amount_rub": 240,
+        "period_from": "2026-12-01",
+        "period_to": "2026-12-31"
+      },
+      {
+        "expense_id": "OZ-EXP-0005",
+        "posting_number": "OZ-2026-0002",
+        "offer_id": "OZ-B-01",
+        "kind": "logistics",
+        "amount_rub": 120,
+        "period_from": "2026-12-01",
+        "period_to": "2026-12-31"
+      },
+      {
+        "expense_id": "OZ-EXP-0006",
+        "posting_number": "OZ-2026-0002",
+        "offer_id": "OZ-B-01",
+        "kind": "advertising",
+        "amount_rub": 80,
+        "period_from": "2026-12-01",
+        "period_to": "2026-12-31"
+      }
+    ]
+  }
+}

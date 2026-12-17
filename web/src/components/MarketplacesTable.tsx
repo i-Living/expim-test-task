@@ -1,11 +1,39 @@
-import { type Period, useMarketplaces } from '@/api'
+import { type MarketplacesResponse, type Period, useMarketplaces } from '@/api'
 import { ErrorAlert, TableSkeleton } from '@/components/Feedback'
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
+import { PaginationBar } from '@/components/PaginationBar'
+import { SortHead } from '@/components/SortHead'
+import { Table, TableBody, TableCell, TableHeader, TableRow } from '@/components/ui/table'
 import { type Dictionary, formatMargin, formatRub, type Lang } from '@/i18n'
+import { usePagination } from '@/lib/pagination'
+import { type SortValue, sortRows, useSort } from '@/lib/sort'
 import { cn } from '@/lib/utils'
+
+type MarketplaceRow = MarketplacesResponse['marketplaces'][number]
+
+type MarketplaceKey =
+  | 'name'
+  | 'revenue_rub'
+  | 'cogs_rub'
+  | 'expenses_rub'
+  | 'profit_rub'
+  | 'margin'
+  | 'commission'
+  | 'logistics'
+  | 'advertising'
+
+const marketplaceValue = (row: MarketplaceRow, key: MarketplaceKey): SortValue => {
+  if (key === 'name') return row.name
+  if (key === 'commission' || key === 'logistics' || key === 'advertising') return row.expense_breakdown[key] ?? null
+  return row[key]
+}
 
 export function MarketplacesTable({ period, lang, t }: { period: Period; lang: Lang; t: Dictionary }) {
   const marketplaces = useMarketplaces(period)
+  const { sort, toggleSort } = useSort<MarketplaceKey>({ key: 'name', dir: 'asc' })
+  const rows = sortRows(marketplaces.data?.marketplaces ?? [], sort, marketplaceValue, lang)
+  const { pageRows, page, pageCount, start, end, total, setPage } = usePagination(rows, {
+    resetKey: `${period.from}|${period.to}|${period.marketplace}`,
+  })
 
   if (marketplaces.isPending) return <TableSkeleton rows={2} />
   if (marketplaces.isError) {
@@ -18,24 +46,29 @@ export function MarketplacesTable({ period, lang, t }: { period: Period; lang: L
   const part = (breakdown: Record<string, number>, kind: string): string =>
     breakdown[kind] === undefined ? '—' : formatRub(breakdown[kind], lang)
 
+  const onSort = (key: MarketplaceKey) => {
+    toggleSort(key)
+    setPage(1)
+  }
+
   return (
-    <div className="overflow-x-auto rounded-lg border border-line bg-card">
+    <div className="rounded-lg border border-line bg-card">
       <Table>
         <TableHeader>
           <TableRow>
-            <TableHead>{t.colMarketplace}</TableHead>
-            <TableHead className="text-right">{t.colRevenue}</TableHead>
-            <TableHead className="text-right">{t.colCogs}</TableHead>
-            <TableHead className="text-right">{t.colExpenses}</TableHead>
-            <TableHead className="text-right">{t.colProfit}</TableHead>
-            <TableHead className="text-right">{t.colMargin}</TableHead>
-            <TableHead className="text-right">{t.colCommission}</TableHead>
-            <TableHead className="text-right">{t.colLogistics}</TableHead>
-            <TableHead className="text-right">{t.colAdvertising}</TableHead>
+            <SortHead label={t.colMarketplace} sortKey="name" sort={sort} onSort={onSort} />
+            <SortHead label={t.colRevenue} sortKey="revenue_rub" sort={sort} onSort={onSort} align="right" />
+            <SortHead label={t.colCogs} sortKey="cogs_rub" sort={sort} onSort={onSort} align="right" />
+            <SortHead label={t.colExpenses} sortKey="expenses_rub" sort={sort} onSort={onSort} align="right" />
+            <SortHead label={t.colProfit} sortKey="profit_rub" sort={sort} onSort={onSort} align="right" />
+            <SortHead label={t.colMargin} sortKey="margin" sort={sort} onSort={onSort} align="right" />
+            <SortHead label={t.colCommission} sortKey="commission" sort={sort} onSort={onSort} align="right" />
+            <SortHead label={t.colLogistics} sortKey="logistics" sort={sort} onSort={onSort} align="right" />
+            <SortHead label={t.colAdvertising} sortKey="advertising" sort={sort} onSort={onSort} align="right" />
           </TableRow>
         </TableHeader>
         <TableBody>
-          {marketplaces.data.marketplaces.map((row) => (
+          {pageRows.map((row) => (
             <TableRow key={row.code}>
               <TableCell className={cn('font-medium', row.code === 'ozon' ? 'text-ozon' : 'text-wb')}>
                 {row.name}
@@ -59,6 +92,16 @@ export function MarketplacesTable({ period, lang, t }: { period: Period; lang: L
           ))}
         </TableBody>
       </Table>
+      <PaginationBar
+        page={page}
+        pageCount={pageCount}
+        start={start}
+        end={end}
+        total={total}
+        onPageChange={setPage}
+        lang={lang}
+        t={t}
+      />
     </div>
   )
 }

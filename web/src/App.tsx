@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { DEFAULT_PERIOD, type Period } from '@/api'
+import { Footer } from '@/components/Footer'
 import { KpiBar } from '@/components/KpiBar'
 import { MarketplacesTable } from '@/components/MarketplacesTable'
 import { OperationForms } from '@/components/OperationForms'
@@ -52,15 +53,15 @@ const App = () => {
       <div className="space-y-8">
         <PeriodBar period={period} onChange={setPeriod} t={t} lang={lang} />
 
-        <Section index="01" title={t.sectionKpi} hint={t.sectionKpiHint}>
+        <Section id="kpi" index="01" title={t.sectionKpi} hint={t.sectionKpiHint}>
           <KpiBar period={period} lang={lang} t={t} />
         </Section>
 
-        <Section index="02" title={t.sectionProducts} hint={t.sectionProductsHint}>
+        <Section id="products" index="02" title={t.sectionProducts} hint={t.sectionProductsHint}>
           <ProductsTable period={period} lang={lang} t={t} />
         </Section>
 
-        <Section index="03" title={t.sectionMarketplaces} hint={t.sectionMarketplacesHint}>
+        <Section id="marketplaces" index="03" title={t.sectionMarketplaces} hint={t.sectionMarketplacesHint}>
           <MarketplacesTable period={period} lang={lang} t={t} />
         </Section>
 
@@ -68,16 +69,16 @@ const App = () => {
           <StockTable lang={lang} t={t} />
         </Section>
 
-        <Section index="05" title={t.sectionOperations} hint={t.sectionOperationsHint}>
+        <Section id="operations" index="05" title={t.sectionOperations} hint={t.sectionOperationsHint}>
           <OperationsFeed period={period} lang={lang} t={t} />
         </Section>
 
-        <Section index="06" title={t.sectionForms} hint={t.sectionFormsHint}>
+        <Section id="forms" index="06" title={t.sectionForms} hint={t.sectionFormsHint}>
           <OperationForms period={period} lang={lang} t={t} />
         </Section>
       </div>
 
-      <footer className="mt-10 border-t border-line pt-3 text-[11px] text-muted-foreground">{t.footer}</footer>
+      <Footer period={period} lang={lang} t={t} />
     </div>
   )
 }

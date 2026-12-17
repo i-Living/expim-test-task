@@ -13,7 +13,7 @@ const ru = {
   sectionKpi: 'Ключевые показатели',
   sectionKpiHint: 'Нажмите на цифру, чтобы увидеть, из каких продаж она сложилась',
   sectionProducts: 'Прибыль по товарам',
-  sectionProductsHint: 'Сортировка по убыванию прибыли',
+  sectionProductsHint: 'По умолчанию — по убыванию прибыли; сортировка — кликом по заголовку столбца',
   sectionMarketplaces: 'По площадкам',
   sectionMarketplacesHint: 'Те же деньги в разрезе каналов и структура расходов',
   sectionStock: 'Остатки',
@@ -71,6 +71,14 @@ const ru = {
   shortfallWarning: 'Остатка не хватает на {n} шт — себестоимость посчитана по доступным партиям',
 
   retry: 'Повторить',
+  pageRange: '{from}–{to} из {total}',
+  pageLabel: 'Страница {page}',
+  pagePrev: 'Предыдущая страница',
+  pageNext: 'Следующая страница',
+  filterPlaceholder: 'Поиск…',
+  noOptions: 'Ничего не найдено',
+  pageInputLabel: 'Номер страницы',
+  pageGo: 'Перейти',
   serverUnavailable: 'Сервер недоступен',
   noData: 'Нет данных за период',
   noStock: 'Нет остатков',
@@ -119,7 +127,13 @@ const ru = {
   noSaleLines: 'Нет строк продаж с непогашенным количеством',
   noProducts: 'Нет товаров',
   pieces: '{n} шт',
-  footer: 'EXPIM · FIFO · целые рубли · SQLite',
+  footerScope: 'Текущий срез',
+  footerNav: 'Разделы',
+  footerStats: 'Продаж: {sales} · товаров: {products} · возвратов: {returns} · партий: {lots} · остаток: {qty} шт',
+  footerFilterTip:
+    'Фильтр площадки сужает продажи и зависящие от них показатели; остатки и поступления к площадке не привязаны.',
+  footerCalcTip:
+    'Себестоимость — по FIFO-партиям; суммы — в целых рублях; каждая операция пересчитывает все показатели.',
 } as const
 
 export type Dictionary = { [K in keyof typeof ru]: string }
@@ -137,7 +151,7 @@ const en: Dictionary = {
   sectionKpi: 'Key figures',
   sectionKpiHint: 'Click a figure to see the sale lines behind it',
   sectionProducts: 'Profit by product',
-  sectionProductsHint: 'Sorted by profit descending',
+  sectionProductsHint: 'Profit descending by default; click a column header to sort',
   sectionMarketplaces: 'By marketplace',
   sectionMarketplacesHint: 'The same money per channel and the expense structure',
   sectionStock: 'Stock',
@@ -195,6 +209,14 @@ const en: Dictionary = {
   shortfallWarning: 'Shortfall of {n} pcs — COGS is calculated from available lots',
 
   retry: 'Retry',
+  pageRange: '{from}–{to} of {total}',
+  pageLabel: 'Page {page}',
+  pagePrev: 'Previous page',
+  pageNext: 'Next page',
+  filterPlaceholder: 'Search…',
+  noOptions: 'No matches',
+  pageInputLabel: 'Page number',
+  pageGo: 'Go',
   serverUnavailable: 'Server unavailable',
   noData: 'No data for the period',
   noStock: 'No stock',
@@ -243,7 +265,12 @@ const en: Dictionary = {
   noSaleLines: 'No sale lines with returnable quantity',
   noProducts: 'No products',
   pieces: '{n} pcs',
-  footer: 'EXPIM · FIFO · integer rubles · SQLite',
+  footerScope: 'Current scope',
+  footerNav: 'Sections',
+  footerStats: 'Sales: {sales} · products: {products} · returns: {returns} · lots: {lots} · stock: {qty} pcs',
+  footerFilterTip:
+    'The marketplace filter narrows sales and the figures derived from them; stock and receipts are not tied to a marketplace.',
+  footerCalcTip: 'COGS follows FIFO lots; amounts are whole rubles; every operation recalculates all figures.',
 }
 
 export const dictionaries: Record<Lang, Dictionary> = { ru, en }

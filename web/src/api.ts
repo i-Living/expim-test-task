@@ -195,3 +195,36 @@ export const useCreateReturn = () => {
     onSuccess: invalidateAll,
   })
 }
+
+export const useDeleteReceipt = () => {
+  const invalidateAll = useInvalidateAll()
+  return useMutation({
+    mutationFn: async (id: number) => {
+      const response = await client.api.receipts[':id'].$delete({ param: { id: String(id) } })
+      if (!response.ok) throw new Error(await errorMessage(response))
+    },
+    onSuccess: invalidateAll,
+  })
+}
+
+export const useDeleteSale = () => {
+  const invalidateAll = useInvalidateAll()
+  return useMutation({
+    mutationFn: async (saleItemId: number) => {
+      const response = await client.api.sales[':id'].$delete({ param: { id: String(saleItemId) } })
+      if (!response.ok) throw new Error(await errorMessage(response))
+    },
+    onSuccess: invalidateAll,
+  })
+}
+
+export const useDeleteReturn = () => {
+  const invalidateAll = useInvalidateAll()
+  return useMutation({
+    mutationFn: async (id: number) => {
+      const response = await client.api.returns[':id'].$delete({ param: { id: String(id) } })
+      if (!response.ok) throw new Error(await errorMessage(response))
+    },
+    onSuccess: invalidateAll,
+  })
+}

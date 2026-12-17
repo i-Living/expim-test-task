@@ -142,3 +142,10 @@ export const createReturn = (db: Database, input: CreateReturnInput): { id: numb
     recalculate(db)
     return { id: returnId }
   })
+
+export const deleteReturn = (db: Database, returnId: number): void =>
+  withTransaction(db, () => {
+    const res = db.query('DELETE FROM returns WHERE id = ?').run(returnId)
+    if (res.changes === 0) throw domainError(404, 'not_found', `return ${returnId} not found`)
+    recalculate(db)
+  })

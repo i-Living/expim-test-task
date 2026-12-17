@@ -28,7 +28,7 @@ Working rules for this repository. The authoritative specification is [`docs/PLA
 
 ## Commands
 
-Status: phase 1 closed — `bun test`, `bun run seed`, `bun run check` work; `dev`/`build`/`start` become real as phases 2–3 close (see `docs/PLAN.md` §12).
+Status: phases 1–2 closed — `bun test`, `bun run seed`, `bun run check`, `bun run dev:api`, `bun run start` work; `dev`/`dev:web`/`build` become real with phase 3 (see `docs/PLAN.md` §12).
 
 ```
 bun install

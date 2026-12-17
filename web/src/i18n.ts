@@ -119,6 +119,19 @@ const ru = {
   addReceipt: 'Добавить поступление',
   addSale: 'Добавить продажу',
   addReturn: 'Оформить возврат',
+  colActions: 'Действия',
+  deleteOperation: 'Удалить операцию',
+  deleteAria: 'Удалить: {product}, {date}',
+  deleteTitle: 'Удалить операцию?',
+  deleteReceiptWarning:
+    'Поступление от {date} ({product}, документ «{doc}») будет удалено вместе с партиями. Все показатели и остатки будут пересчитаны. Действие нельзя отменить.',
+  deleteSaleWarning:
+    'Продажа от {date} ({product}, документ «{doc}») будет удалена вместе со связанными возвратами и расходами. Все показатели будут пересчитаны. Действие нельзя отменить.',
+  deleteReturnWarning:
+    'Возврат от {date} ({product}, документ «{doc}») будет удалён. Себестоимость, расходы и остатки будут пересчитаны. Действие нельзя отменить.',
+  deleteConfirm: 'Удалить',
+  deleting: 'Удаление…',
+  cancel: 'Отмена',
   submitting: 'Отправка…',
   available: 'доступно {n}',
   returnQtyLimit: 'Количество: от 1 до {n}',
@@ -257,6 +270,19 @@ const en: Dictionary = {
   addReceipt: 'Add receipt',
   addSale: 'Add sale',
   addReturn: 'Create return',
+  colActions: 'Actions',
+  deleteOperation: 'Delete operation',
+  deleteAria: 'Delete: {product}, {date}',
+  deleteTitle: 'Delete operation?',
+  deleteReceiptWarning:
+    'The receipt dated {date} ({product}, document “{doc}”) will be deleted together with its lots. All figures and stock will be recalculated. This action cannot be undone.',
+  deleteSaleWarning:
+    'The sale dated {date} ({product}, document “{doc}”) will be deleted together with its returns and expenses. All figures will be recalculated. This action cannot be undone.',
+  deleteReturnWarning:
+    'The return dated {date} ({product}, document “{doc}”) will be deleted. COGS, expenses and stock will be recalculated. This action cannot be undone.',
+  deleteConfirm: 'Delete',
+  deleting: 'Deleting…',
+  cancel: 'Cancel',
   submitting: 'Submitting…',
   available: '{n} available',
   returnQtyLimit: 'Quantity: 1 to {n}',

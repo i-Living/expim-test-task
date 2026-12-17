@@ -16,8 +16,8 @@ import {
   getSummary,
 } from '../domain/metrics'
 import { isValidDate } from '../domain/period'
-import { createReceipt, createSale } from '../domain/records'
-import { createReturn } from '../domain/returns'
+import { createReceipt, createSale, deleteReceipt, deleteSaleByItem } from '../domain/records'
+import { createReturn, deleteReturn } from '../domain/returns'
 import { MARKETPLACE_CODES } from '../domain/types'
 
 const dateSchema = z.string().refine(isValidDate, { message: 'must be a valid YYYY-MM-DD date' })
@@ -63,7 +63,7 @@ const errorBody = (code: string, message: string) => ({ error: { code, message }
 const issuesMessage = (issues: readonly { path: readonly PropertyKey[]; message: string }[]): string =>
   issues.map((issue) => `${issue.path.map(String).join('.') || 'request'}: ${issue.message}`).join('; ')
 
-const parseSaleItemId = (raw: string | undefined): number => {
+const parseId = (raw: string | undefined): number => {
   if (!raw || !/^\d+$/.test(raw)) {
     throw domainError(400, 'validation_error', 'id must be a positive integer')
   }
@@ -105,7 +105,7 @@ export const createApp = (db: Database) =>
       ),
       (c) => c.json(getSales(db, c.req.valid('query'))),
     )
-    .get('/api/sales/:id', (c) => c.json(getSaleDetail(db, parseSaleItemId(c.req.param('id')))))
+    .get('/api/sales/:id', (c) => c.json(getSaleDetail(db, parseId(c.req.param('id')))))
     .get('/api/receipts', (c) => c.json(getReceipts(db)))
     .get('/api/stock', (c) => c.json(getStock(db)))
     .get('/api/returns', (c) => c.json(getReturns(db)))
@@ -116,6 +116,10 @@ export const createApp = (db: Database) =>
       ),
       (c) => c.json(createReceipt(db, c.req.valid('json')), 201),
     )
+    .delete('/api/receipts/:id', (c) => {
+      deleteReceipt(db, parseId(c.req.param('id')))
+      return c.body(null, 204)
+    })
     .post(
       '/api/sales',
       zValidator('json', saleBodySchema, (result, c) =>
@@ -123,6 +127,10 @@ export const createApp = (db: Database) =>
       ),
       (c) => c.json(createSale(db, c.req.valid('json')), 201),
     )
+    .delete('/api/sales/:id', (c) => {
+      deleteSaleByItem(db, parseId(c.req.param('id')))
+      return c.body(null, 204)
+    })
     .post(
       '/api/returns',
       zValidator('json', returnBodySchema, (result, c) =>
@@ -143,6 +151,10 @@ export const createApp = (db: Database) =>
         return c.json(result, 201)
       },
     )
+    .delete('/api/returns/:id', (c) => {
+      deleteReturn(db, parseId(c.req.param('id')))
+      return c.body(null, 204)
+    })
     .post('/api/import/fixtures', (c) => c.json(importFixtures(db)))
     .notFound((c) => c.json(errorBody('not_found', 'Route not found'), 404))
     .onError((error, c) => {

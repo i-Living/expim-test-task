@@ -39,6 +39,20 @@ export const createReceipt = (db: Database, input: CreateReceiptInput): { id: nu
     return { id: receiptId }
   })
 
+export const deleteReceipt = (db: Database, receiptId: number): void =>
+  withTransaction(db, () => {
+    const receipt = db.query('SELECT id FROM receipts WHERE id = ?').get(receiptId)
+    if (!receipt) throw domainError(404, 'not_found', `receipt ${receiptId} not found`)
+    db.query(
+      'DELETE FROM sale_item_allocations WHERE receipt_item_id IN (SELECT id FROM receipt_items WHERE receipt_id = ?)',
+    ).run(receiptId)
+    db.query(
+      'DELETE FROM return_item_lots WHERE receipt_item_id IN (SELECT id FROM receipt_items WHERE receipt_id = ?)',
+    ).run(receiptId)
+    db.query('DELETE FROM receipts WHERE id = ?').run(receiptId)
+    recalculate(db)
+  })
+
 export type CreateSaleInput = {
   sold_at: string
   marketplace: MarketplaceCode
@@ -79,4 +93,18 @@ export const createSale = (db: Database, input: CreateSaleInput): { id: number }
     )
     recalculate(db)
     return { id: saleId }
+  })
+
+export const deleteSaleByItem = (db: Database, saleItemId: number): void =>
+  withTransaction(db, () => {
+    const item = db.query('SELECT sale_id FROM sale_items WHERE id = ?').get(saleItemId) as {
+      sale_id: number
+    } | null
+    if (!item) throw domainError(404, 'not_found', `sale item ${saleItemId} not found`)
+    db.query('DELETE FROM expenses WHERE sale_item_id IN (SELECT id FROM sale_items WHERE sale_id = ?)').run(
+      item.sale_id,
+    )
+    db.query('DELETE FROM returns WHERE sale_id = ?').run(item.sale_id)
+    db.query('DELETE FROM sales WHERE id = ?').run(item.sale_id)
+    recalculate(db)
   })

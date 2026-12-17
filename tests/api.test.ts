@@ -27,6 +27,13 @@ describe('api', () => {
     expect(toBasisPoints(summary.margin)).toBe(429)
     expect(summary.stock_value_rub).toBe(3800)
 
+    const reimportRes = await app.request('/api/import/fixtures', { method: 'POST' })
+    expect(reimportRes.status).toBe(200)
+    const reimport = (await reimportRes.json()) as { inserted: number; updated: number; unchanged: number }
+    expect(reimport).toEqual({ inserted: 0, updated: 0, unchanged: 21 })
+    const summaryAfterReimport = (await (await app.request(`/api/summary?${query}`)).json()) as unknown
+    expect(summaryAfterReimport).toEqual(summary)
+
     const badDateRes = await app.request('/api/summary?from=2026-13-40&to=2026-12-31')
     expect(badDateRes.status).toBe(400)
     const badDate = (await badDateRes.json()) as { error: { code: string; message: string } }
